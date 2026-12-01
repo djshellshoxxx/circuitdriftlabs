@@ -26,6 +26,34 @@
 .button:not(.button--secondary):not(.secondary) { color: #0e1116; }
 .diagram-caption a, .callout a { text-decoration: underline; text-underline-offset: .18em; }
 
+.impact-section, .creator-section { border-bottom: 1px solid var(--edge); }
+.impact-points, .origin-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.impact-points .card, .origin-grid .card { padding: 24px; }
+.impact-points h3, .origin-grid h3 { margin-bottom: 12px; font-size: 21px; line-height: 1.3; }
+.impact-points p, .origin-grid p, .impact-example > p { color: var(--muted-strong); font-size: 15px; line-height: 1.7; }
+.impact-example { margin-top: 48px; padding: 28px; border: 1px solid var(--edge); background: var(--surface); }
+.impact-example > h3 { font-size: 28px; }
+.impact-trade-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; padding: 0; margin: 0; list-style: none; }
+.impact-trade { position: relative; padding: 20px; }
+.impact-trade:not(:last-child)::after { position: absolute; right: -24px; top: 50%; content: "→"; color: var(--teal); font: 24px var(--mono); }
+.impact-trade h4 { margin: 0 0 16px; color: var(--ink); font-size: 20px; line-height: 1.35; }
+.impact-trade p { color: var(--muted-strong); font-size: 15px; }
+.impact-pair { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 12px; border-top: 1px solid var(--edge); font: 14px/1.5 var(--mono); }
+.impact-pair strong { color: var(--teal); }
+.impact-balances { width: 100%; border-collapse: collapse; margin-top: 24px; font-size: 14px; }
+.impact-balances caption { padding: 12px 0; color: var(--muted-strong); text-align: left; }
+.impact-balances th, .impact-balances td { padding: 12px; border-bottom: 1px solid var(--edge); text-align: left; }
+.impact-balances td { font-family: var(--mono); }
+.impact-payoff { margin-top: 24px; }
+.role-section--four .role-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .role-section--four .role-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .impact-points, .origin-grid, .impact-trade-grid { grid-template-columns: 1fr; }
+  .impact-example { padding: 16px; }
+  .impact-trade:not(:last-child)::after { right: 50%; top: auto; bottom: -28px; content: "↓"; }
+}
+@media (max-width: 620px) { .role-section--four .role-grid { grid-template-columns: 1fr; } }
+
 * {
   box-sizing: border-box;
 }

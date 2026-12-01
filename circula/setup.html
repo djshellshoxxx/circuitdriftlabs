@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0e1116">
-  <title>Circula setup and first trade — Circuit Drift Labs</title>
+  <title>Circula setup and first trade | Circuit Drift Labs</title>
   <meta name="description" content="Start the Circula browser demo, follow a first trade, or set up the real self-hosted Go and SQLite service. Illustrated setup, reset and operations guidance.">
   <link rel="icon" href="cld-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="showcase.css">
@@ -13,17 +13,17 @@
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Circula setup and first trade — Circuit Drift Labs">
+  <meta property="og:title" content="Circula setup and first trade | Circuit Drift Labs">
   <meta property="og:description" content="Start the Circula browser demo, follow a first trade, or set up the real self-hosted Go and SQLite service. Illustrated setup, reset and operations guidance.">
   <meta property="og:url" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html">
   <meta property="og:site_name" content="Circuit Drift Labs">
   <meta property="og:image" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/social-card.png">
   <meta property="og:image:alt" content="Circula: community trades, clear consent and a balanced ledger">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Circula setup and first trade — Circuit Drift Labs">
+  <meta name="twitter:title" content="Circula setup and first trade | Circuit Drift Labs">
   <meta name="twitter:description" content="Start the Circula browser demo, follow a first trade, or set up the real self-hosted Go and SQLite service. Illustrated setup, reset and operations guidance.">
   <meta name="twitter:image" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/social-card.png">
-  <script type="application/ld+json" data-showcase-seo>{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html","url":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html","name":"Circula setup and first trade — Circuit Drift Labs","description":"Start the Circula browser demo, follow a first trade, or set up the real self-hosted Go and SQLite service. Illustrated setup, reset and operations guidance.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Circuit Drift Labs","url":"https://djshellshoxxx.github.io/circuitdriftlabs/"},"about":{"@type":"SoftwareSourceCode","name":"Circula","codeRepository":"https://github.com/djshellshoxxx/circula","programmingLanguage":"Go"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Circuit Drift Labs","item":"https://djshellshoxxx.github.io/circuitdriftlabs/"},{"@type":"ListItem","position":2,"name":"Circula","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/"},{"@type":"ListItem","position":3,"name":"Setup and first trade","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html"}]}]}</script>
+  <script type="application/ld+json" data-showcase-seo>{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html","url":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html","name":"Circula setup and first trade | Circuit Drift Labs","description":"Start the Circula browser demo, follow a first trade, or set up the real self-hosted Go and SQLite service. Illustrated setup, reset and operations guidance.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Circuit Drift Labs","url":"https://djshellshoxxx.github.io/circuitdriftlabs/"},"about":{"@type":"SoftwareSourceCode","name":"Circula","codeRepository":"https://github.com/djshellshoxxx/circula","programmingLanguage":"Go"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Circuit Drift Labs","item":"https://djshellshoxxx.github.io/circuitdriftlabs/"},{"@type":"ListItem","position":2,"name":"Circula","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/"},{"@type":"ListItem","position":3,"name":"Setup and first trade","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html"}]}]}</script>
 </head>
 <body class="setup-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,7 +37,7 @@
       <p class="eyebrow">04 / SETUP &amp; FIRST STEPS</p>
       <h1>Start with a pretend trade.<br>Build understanding first.</h1>
       <p class="lead">The showcase explains the system. The sandbox lets you try a small sample. The real service runs separately on a computer you manage.</p>
-      <div class="callout"><strong>Like you’re ten:</strong> try the board game with practice pieces before you set up a club’s real scorebook. Sample credits are made-up accounting units, not money.</div>
+      <div class="callout"><strong>Plain-English version:</strong> try the board game with practice pieces before you set up a club’s real scorebook. Sample credits are pretend accounting units with no cash value.</div>
     </section>
 
     <section aria-labelledby="choose-title">
@@ -60,12 +60,12 @@
         <li>Reset and try a decline or withdrawal. Nothing posts. Then try <strong>Request payment</strong>: it asks the other member to pay, so it holds none of their credit before consent.</li>
       </ol>
       <figure class="diagram" aria-labelledby="trade-caption"><div class="flow"><div class="flow-node">Maya proposes 25<br><small>No ledger entry yet</small></div><span class="flow-arrow" aria-hidden="true">→</span><div class="decision">Leo agrees?</div><span class="flow-arrow" aria-hidden="true">→</span><div class="branch"><div class="flow-node"><strong>Yes</strong> · complete<br><small>Maya −25 / Leo +25</small></div><div class="flow-node"><strong>No</strong> · decline<br><small>No posting; hold released</small></div></div></div><figcaption class="diagram-caption" id="trade-caption">The other member decides. Acceptance checks the payer’s posted balance and limit again; a failed check leaves the proposal open without posting.</figcaption></figure>
-      <div class="callout"><strong>What the negative number means:</strong> Leo’s −100.00 starting balance is allowed by the sample network’s 300.00 credit limit. It is not a cash overdraft. The three starting member balances add to zero.</div>
+      <div class="callout"><strong>What the negative number means:</strong> Leo’s −100.00 starting balance falls within the sample network’s 300.00 credit limit. It is an account balance under network rules; no cash moves. The three starting member balances add to zero.</div>
     </section>
 
     <section id="local-demo" aria-labelledby="local-title">
       <div class="section-head"><p class="eyebrow">LOCAL SHOWCASE</p><h2 id="local-title">Run the pages on your own computer.</h2></div>
-      <p>Download or check out the <a href="https://github.com/djshellshoxxx/circuitdriftlabs">Circuit Drift Labs website repository</a>. The published showcase files are in its <code>circula</code> folder. Open <code>circula/index.html</code> for the overview or <code>circula/sandbox.html</code> for the practice interface; no installation is needed to open those files.</p>
+      <p>Download or check out the <a href="https://github.com/djshellshoxxx/circuitdriftlabs">Circuit Drift Labs website repository</a>. The published showcase files are in its <code>circula</code> folder. Open <code>circula/index.html</code> for the overview or <code>circula/sandbox.html</code> for the practice interface. Opening those files needs no installation.</p>
       <p>If your browser restricts storage on file URLs, use a local server instead. With Python 3 installed, run this from the Circuit Drift Labs repository root on Windows, macOS or Linux:</p>
       <pre><code>python -m http.server 4173 --bind 127.0.0.1 --directory circula</code></pre>
       <p>Open <a href="http://127.0.0.1:4173/">http://127.0.0.1:4173/</a>. Stop that terminal server with <kbd>Ctrl</kbd> + <kbd>C</kbd>. It serves the downloaded static showcase folder and listens only on your own computer. There are no external fonts, analytics or CDN assets required to use the pages.</p>
@@ -74,7 +74,7 @@
 
     <section id="real-service" aria-labelledby="real-title">
       <div class="section-head"><p class="eyebrow">SEPARATE / REAL SERVICE</p><h2 id="real-title">A local test network, step by step.</h2></div>
-      <p>The actual service needs the Go version declared in <a href="https://github.com/djshellshoxxx/circula/blob/main/go.mod">go.mod</a> (1.26.11 at this source checkpoint). These commands follow the repository’s <a href="https://github.com/djshellshoxxx/circula#quickstart">Quickstart</a>. They set up a local test instance, not a deployment approval.</p>
+      <p>The actual service needs the Go version declared in <a href="https://github.com/djshellshoxxx/circula/blob/main/go.mod">go.mod</a> (1.26.11 at this source checkpoint). These commands follow the repository’s <a href="https://github.com/djshellshoxxx/circula#quickstart">Quickstart</a>. They start a local test instance. Review deployment requirements separately before putting a service online.</p>
       <figure class="diagram" aria-labelledby="install-caption"><div class="flow"><div class="flow-node">Build the program</div><span class="flow-arrow" aria-hidden="true">→</span><div class="flow-node">Create database</div><span class="flow-arrow" aria-hidden="true">→</span><div class="flow-node">Create operator</div><span class="flow-arrow" aria-hidden="true">→</span><div class="flow-node">Start local server</div><span class="flow-arrow" aria-hidden="true">→</span><div class="flow-node">Create a network</div></div><figcaption class="diagram-caption" id="install-caption">The operator looks after the server. Network members and administrators use the application and its network-specific rules.</figcaption></figure>
       <details><summary>Windows PowerShell commands</summary><pre><code>New-Item -ItemType Directory -Force bin, data | Out-Null
 go build -trimpath -o bin/circula.exe ./cmd/circula
@@ -117,9 +117,9 @@ circula backup &lt;destination&gt;</code></pre>
     </section>
 
     <section id="faq" aria-labelledby="faq-title"><div class="section-head"><h2 id="faq-title">Common setup questions</h2></div>
-      <details><summary>Does this public page reveal a private network?</summary><p>No. These are fictional examples. Outside observers do not get private member or transaction access by visiting the showcase. A real network needs its own authenticated access rules.</p></details>
+      <details><summary>Does this public page reveal a private network?</summary><p>The showcase contains fictional examples and no private member or transaction records. A live network uses its own authenticated access rules.</p></details>
       <details><summary>Why can’t I sign in with Maya’s name?</summary><p>Maya is a practice character held in the sandbox’s browser storage. The real application has separate accounts, a database and authentication.</p></details>
-      <details><summary>Can credits be exchanged for cash?</summary><p>The software records a network’s accounting units. It does not promise cash redemption, a price or that anyone will accept a trade. Members must agree on what they are offering.</p></details>
+      <details><summary>Can credits be exchanged for cash?</summary><p>The software records a network’s accounting units. It promises no cash redemption or price. Each member chooses whether to accept an offer.</p></details>
       <details><summary>Where are the missing features and credits?</summary><p>The <a href="examples.html#credits">credits page</a> links the actual libraries and tools. The <a href="guide.html#capabilities">feature guide</a> distinguishes the real service, the smaller simulation and unresolved work.</p></details>
     </section>
   </main>

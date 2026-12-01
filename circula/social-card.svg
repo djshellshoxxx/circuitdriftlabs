@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Circula — Credit moves by agreement</title>
+  <title id="title">Circula | Trade goods and skills</title>
   <desc id="desc">A Circuit Drift Labs project about community credit accounting. A technical network diagram shows three members connected by orange and teal exchange paths around the equation net change equals zero.</desc>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
@@ -28,9 +28,9 @@
   <text x="1118" y="76" fill="#8a929e" font-family="Consolas,monospace" font-size="10" letter-spacing="1">FIELD / 001</text>
 
   <text x="64" y="235" fill="#4fb6c4" font-family="Consolas,monospace" font-size="13" letter-spacing="2">A SAMPLE COOPERATIVE LEDGER</text>
-  <text x="60" y="322" fill="#e6e8ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-4">Credit moves</text>
-  <text x="60" y="405" fill="#b0b7c1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-4">by agreement.</text>
-  <text x="65" y="466" fill="#8a929e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21">Consent first. Paired entries. Net change stays at zero.</text>
+  <text x="60" y="322" fill="#e6e8ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-4">Trade goods</text>
+  <text x="60" y="405" fill="#b0b7c1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-4">and skills.</text>
+  <text x="65" y="466" fill="#8a929e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21">Both members agree. Each trade has two entries.</text>
   <path d="M64 526h45" stroke="#e8532a" stroke-width="4"/>
   <text x="124" y="532" fill="#8a929e" font-family="Consolas,monospace" font-size="12" letter-spacing="1">FICTIONAL SAMPLE / CREDITS ARE NOT MONEY</text>
 
