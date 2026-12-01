@@ -1,0 +1,27 @@
+{
+  "baseURL": "https://djshellshoxxx.github.io/circuitdriftlabs/circula/",
+  "files": [
+    "index.html",
+    "guide.html",
+    "examples.html",
+    "setup.html",
+    "sandbox.html",
+    "showcase.css",
+    "showcase.js",
+    "cld-sandbox.css",
+    "styles.css",
+    "app.js",
+    "model.js",
+    "cld-mark.svg",
+    "social-card.svg",
+    "social-card.png",
+    "sitemap.xml"
+  ],
+  "contentPages": [
+    "https://djshellshoxxx.github.io/circuitdriftlabs/circula/",
+    "https://djshellshoxxx.github.io/circuitdriftlabs/circula/guide.html",
+    "https://djshellshoxxx.github.io/circuitdriftlabs/circula/examples.html",
+    "https://djshellshoxxx.github.io/circuitdriftlabs/circula/setup.html"
+  ],
+  "simulationOnly": true
+}

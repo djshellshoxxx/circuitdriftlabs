@@ -1,0 +1,67 @@
+/* Circuit Drift Labs showcase adaptation. Brand materials © 2026 Sheldon Davidson. */
+:root {
+  color-scheme: dark;
+  --paper: #0e1116;
+  --surface: #171b22;
+  --ink: #e6e8ec;
+  --muted: #a0a9b5;
+  --line: #303844;
+  --green: #e8532a;
+  --green-dark: #ff9878;
+  --mint: #231b18;
+  --coral: #f2c14e;
+  --shadow: 0 8px 24px #0004;
+  font-family: Inter, "Space Grotesk", "Segoe UI", Arial, sans-serif;
+}
+body { background: var(--paper); color: var(--ink); }
+.showcase-return { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); font: 500 12px/1.4 Consolas, monospace; }
+.showcase-return a { color: #78d2dd; text-decoration: underline; text-underline-offset: 4px; }
+.showcase-return a:first-child { color: #ff9878; }
+.sidebar, .topbar, .panel, .account-card, .summary-card, .network-switcher, .hero-stamp, .local-card, .toast { background: var(--surface); color: var(--ink); border-color: var(--line); }
+.sidebar::before { content: ""; position: absolute; left: 0; top: 0; width: 18px; height: 3px; transform: rotate(-45deg); transform-origin: left center; background: #e8532a; }
+.brand, .account-name strong, .panel-heading h2, .panel h2, .welcome-row h1, .page-title-row h1, .guide-panel h2, .guide-panel h3, .guide-section h2, .guide-section h3, .trade-primary strong, .table-toolbar strong, .pending-item strong, .account-value { color: var(--ink); }
+.brand-dot, .brand small, .actor-label, .eyebrow, .nav-caption, .minor-label, .field-label, .trade-id, .trade-label, .breadcrumbs, .breadcrumbs strong, .account-caption, .account-name small, .account-meta, .account-meta strong, .top-actions label, .panel-intro, .lead, .form-footer p, .direction-note, .subtle-note, .sidebar-foot, .site-footer, .table-toolbar span, .filter-label, .summary-card span, .ledger-panel th, .guide-panel p, .guide-panel li, .guide-copy, .diagram-note, .diagram-caption { color: var(--muted); }
+.field-label { font-size: 12px; }
+.primary-button, .small-button:not(.secondary):not(.danger) { background: #e8532a; color: #0e1116; border-color: #e8532a; font-weight: 750; }
+.primary-button:hover, .small-button:not(.secondary):not(.danger):hover { background: #ff805c; }
+.secondary-button, .reset-button, .small-button.secondary, .small-button.danger, .nav-count, .step-chip, .verified-chip, .status-pill { background: #202731; color: var(--ink); border-color: #48525f; }
+.small-button.danger { color: #ffb297; }
+.nav-link { color: #b4bdc8; }
+.nav-link:hover, .nav-link.active { background: #252026; color: #ff9878; }
+.network-icon, .avatar, .hero-stamp .stamp-ring, .step-chip span, .example-number { background: #28313d; color: #80d1dc; border-color: #48525f; }
+.example-strip, .consent-note, .demo-banner, .tip-card, .guide-callout, .local-card { background: #19232b; border-color: #344957; color: #d8e4ed; }
+.demo-banner p, .demo-banner strong, .banner-mark { color: #e6e8ec; }
+.banner-tag { color: #f2c14e; }
+.example-copy h3, .example-copy p, .example-copy .eyebrow, .text-button, .example-strip button { color: #c4e8ed; }
+.available-preview { background: #14272d; border-color: #31545a; }
+.available-preview span { color: #a8cbd0; }
+.available-preview strong { color: #85dce7; }
+input, select, textarea, .amount-wrap { background: #10151d; color: var(--ink); border-color: #556171; }
+input::placeholder { color: #9aa6b6; }
+.amount-wrap > span { background: #26313e; color: #b8c7d6; }
+.member-avatar.maya, .member-avatar.leo, .member-avatar.nia { background: #283440; color: #e6e8ec; }
+.negative, .account-value.negative { color: #f2c14e; }
+.positive { color: #7bc96f; }
+.account-meta, .pending-item, .trade-row, .activity-item, .table-toolbar, td, th { border-color: var(--line); }
+.pending-item p, .trade-direction, .trade-primary small, .activity-item p, .activity-item small, .empty-hint, .hero-stamp small, .hero-stamp b { color: #aab6c4; }
+.activity-item strong, .trade-amount, .number-cell { color: var(--ink); }
+.status-pill.completed, .verified-chip { background: #1c3028; color: #a3e897; border-color: #426345; }
+.status-pill.declined, .status-pill.cancelled { background: #2e2721; color: #f4c67e; }
+.status-pill:not(.completed):not(.declined):not(.cancelled) { background: #31281b; color: #f2d17c; }
+.form-message.error { color: #ffb19d; }
+.flow-step, .flow-box, .posting-card, .entry-card, .arch-node { background: #171f29; color: var(--ink); border-color: #465568; }
+.flow-step strong, .flow-box strong, .posting-card strong, .arch-node strong { color: var(--ink); }
+.flow-step p, .flow-box p, .posting-card p, .arch-node p, .arch-node small { color: #b2c1ce; }
+.flow-arrow, .entry-connector, .arch-arrow { color: #4fb6c4; }
+.architecture-diagram, .flow-diagram, .ledger-diagram { border-color: var(--line); }
+.main-shell h2, .main-shell h3 { color: var(--ink); }
+.main-shell a:focus-visible, .main-shell button:focus-visible, .main-shell input:focus-visible, .main-shell select:focus-visible { outline-color: #78d2dd; }
+@media (max-width: 700px) { .showcase-return { padding: 12px 0; gap: 12px; font-size: 11px; } }
+.amount-wrap input { color: var(--ink); }
+.example-copy p:nth-child(3) { color: #b0bac7; font-size: 12px; }
+.quiet-button { color: #8adbe5; font-size: 12px; }
+.tip-card > div > strong { color: #e6e8ec; font-size: 12px; }
+.tip-card > div > p { color: #b0bac7; font-size: 12px; }
+.tip-card .inline-link { color: #8adbe5; font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.account-meta, .account-caption, .account-name small { font-size: 11px; }
+.account-name strong, .empty-hint { font-size: 12px; }

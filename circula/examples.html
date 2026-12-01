@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plain-English examples of community credit networks: practical industry scenarios, fair comparisons, setup tradeoffs and source credits for Circula.">
+  <meta name="theme-color" content="#0e1116">
+  <title>Community credit examples and comparisons | Circula</title>
+  <link rel="stylesheet" href="showcase.css">
+
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://djshellshoxxx.github.io/circuitdriftlabs/circula/examples.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Community credit examples and comparisons | Circula">
+  <meta property="og:description" content="Plain-English examples of community credit networks: practical industry scenarios, fair comparisons, setup tradeoffs and source credits for Circula.">
+  <meta property="og:url" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/examples.html">
+  <meta property="og:site_name" content="Circuit Drift Labs">
+  <meta property="og:image" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/social-card.png">
+  <meta property="og:image:alt" content="Circula: community trades, clear consent and a balanced ledger">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Community credit examples and comparisons | Circula">
+  <meta name="twitter:description" content="Plain-English examples of community credit networks: practical industry scenarios, fair comparisons, setup tradeoffs and source credits for Circula.">
+  <meta name="twitter:image" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/social-card.png">
+  <script type="application/ld+json" data-showcase-seo>{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/examples.html","url":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/examples.html","name":"Community credit examples and comparisons | Circula","description":"Plain-English examples of community credit networks: practical industry scenarios, fair comparisons, setup tradeoffs and source credits for Circula.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Circuit Drift Labs","url":"https://djshellshoxxx.github.io/circuitdriftlabs/"},"about":{"@type":"SoftwareSourceCode","name":"Circula","codeRepository":"https://github.com/djshellshoxxx/circula","programmingLanguage":"Go"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Circuit Drift Labs","item":"https://djshellshoxxx.github.io/circuitdriftlabs/"},{"@type":"ListItem","position":2,"name":"Circula","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/"},{"@type":"ListItem","position":3,"name":"Examples, comparisons and credits","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/examples.html"}]}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-wordmark" href="https://djshellshoxxx.github.io/circuitdriftlabs/" aria-label="Circuit Drift Labs home">
+        <img class="cld-mark" src="cld-mark.svg" alt="">
+        <span class="wordmark-type">CIRCUIT DRIFT LABS<small>DEVELOPMENT WING / 01</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">Overview <span class="nav-index">01</span></a>
+        <a href="guide.html">Visual guide</a>
+        <a class="nav-current" href="examples.html" aria-current="page">Examples</a>
+        <a href="setup.html">Setup</a>
+      </nav>
+      <a class="button button--small" href="sandbox.html">Try the sandbox <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="circulation" class="hero section-pad" aria-labelledby="page-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> PRACTICAL FIT <span class="eyebrow-divider">/</span> HYPOTHETICAL EXAMPLES</p>
+          <h1 id="page-title">When local credits help people work together</h1>
+          <p class="lead">Circula records trades inside a group that agrees on its own rules. Think of it as a shared notebook for “I helped you; you helped someone else”—with both sides recorded when the trade is accepted.</p>
+          <div class="hero-meta" aria-label="Circula at a glance">
+            <span>SELF-HOSTED GO SERVICE</span>
+            <span>SQLITE DATABASE</span>
+            <span>NETWORK-ONLY UNITS</span>
+          </div>
+          <p class="callout">The credit is a group record, not cash in a wallet. It has no promised value outside the network, and no one is required to accept a trade.</p>
+          <div class="hero-actions">
+            <a class="button" href="sandbox.html">Try the sandbox <span aria-hidden="true">↗</span></a>
+            <a class="button button--secondary" href="#chooser">Choose a starting point <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-topline"><span>FIG. 01 / A THREE-MEMBER LOOP</span><span class="art-status"><i aria-hidden="true"></i> AGREED TRADES</span></div>
+          <figure class="diagram hero-diagram">
+            <svg viewBox="0 0 960 205" role="img" aria-labelledby="loop-title loop-desc">
+              <title id="loop-title">A three-person circulation example</title>
+              <desc id="loop-desc">Maya pays Leo 10 network credits for a bike repair. Leo pays Nia 10 for a meal. Nia pays Maya 10 for studio time. Each trade is accepted before paired balances are posted.</desc>
+              <rect x="12" y="36" width="270" height="132" rx="16" fill="#171b22" stroke="#2a303a" stroke-width="2" />
+              <text x="147" y="68" text-anchor="middle" fill="#4fb6c4" font-size="15">TRADE 1 · AGREED</text>
+              <text x="147" y="98" text-anchor="middle" fill="#e6e8ec" font-size="20">Maya gets a bike repair</text>
+              <text x="147" y="126" text-anchor="middle" fill="#8a929e" font-size="15">Maya −10 · Leo +10</text>
+              <path d="M290 102 H340" stroke="#4fb6c4" stroke-width="3" />
+              <polygon points="340,96 352,102 340,108" fill="#4fb6c4" />
+              <rect x="354" y="36" width="250" height="132" rx="16" fill="#171b22" stroke="#2a303a" stroke-width="2" />
+              <text x="479" y="68" text-anchor="middle" fill="#4fb6c4" font-size="15">TRADE 2 · AGREED</text>
+              <text x="479" y="98" text-anchor="middle" fill="#e6e8ec" font-size="20">Leo gets Nia’s meal</text>
+              <text x="479" y="126" text-anchor="middle" fill="#8a929e" font-size="15">Leo −10 · Nia +10</text>
+              <path d="M612 102 H662" stroke="#4fb6c4" stroke-width="3" />
+              <polygon points="662,96 674,102 662,108" fill="#4fb6c4" />
+              <rect x="676" y="36" width="270" height="132" rx="16" fill="#171b22" stroke="#2a303a" stroke-width="2" />
+              <text x="811" y="68" text-anchor="middle" fill="#4fb6c4" font-size="15">TRADE 3 · AGREED</text>
+              <text x="811" y="98" text-anchor="middle" fill="#e6e8ec" font-size="20">Nia gets Maya’s studio</text>
+              <text x="811" y="126" text-anchor="middle" fill="#8a929e" font-size="15">Nia −10 · Maya +10</text>
+              <text x="480" y="194" text-anchor="middle" fill="#7bc96f" font-size="15">After the loop: all three balances return to zero</text>
+            </svg>
+            <figcaption class="art-footnote">A hypothetical circulation pattern. Credit limits and members’ choices still matter.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+    <section class="section-pad" aria-labelledby="circulation-title">
+      <div class="section-head">
+        <p class="eyebrow">ONE SHARED LOOP</p>
+        <h2 id="circulation-title">Three people can keep a useful unit moving</h2>
+        <p>Imagine a local group agrees that 10 of its credits is a fair price for each example below. A trade is proposed, the other person agrees, and the ledger records equal and opposite changes. The balances move; no physical token travels.</p>
+      </div>
+      <div class="callout">
+        <strong>Plain-English version:</strong> It is like a tab at a neighborhood picnic. You might help one person, then use your tab when another person helps you. The group agrees on the tab rules; it cannot be taken to a bank for cash.
+      </div>
+    </section>
+
+    <section id="industries" class="section-pad" aria-labelledby="industries-title">
+      <div class="section-head">
+        <p class="eyebrow">12 POSSIBLE SITUATIONS</p>
+        <h2 id="industries-title">Where could a shared credit ledger fit?</h2>
+        <p>These are thought experiments, not customer stories. Each assumes people choose to join, agree on a unit and offer something others are willing to use.</p>
+      </div>
+      <div class="grid feature-grid scenario-grid">
+        <article class="card feature-card">
+          <p class="eyebrow">01 · CREATIVE WORK</p>
+          <h3>Freelancers, studios and DJs</h3>
+          <p class="scenario-analogy">Like a shared greenroom tab for people trading creative help.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Ava</strong> mixes a track for North Studio</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>20 credits</strong> agreed after delivery</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Ava</strong> books a session with Kai</span>
+          </div>
+          <p><strong>Useful when:</strong> members have spare studio time and complementary skills. <strong>Plan for:</strong> clear scope, revision limits and outside cash costs such as rent or equipment.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">02 · REPAIR & MAKING</p>
+          <h3>Repair cafés and makerspaces</h3>
+          <p class="scenario-analogy">Like a tool library’s sign-out book, with a record of who helped whom.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Len</strong> repairs Noor’s bike</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>12 credits</strong> accepted by both</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Len</strong> uses the bench with Inez</span>
+          </div>
+          <p><strong>Useful when:</strong> members can share skills, tools or workshop access. <strong>Plan for:</strong> materials, safety, tool upkeep and services that still need cash.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">03 · FOOD & FARMING</p>
+          <h3>Growers and food co-ops</h3>
+          <p class="scenario-analogy">Like a harvest share ledger connecting several small producers.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Toma</strong> supplies apples to the co-op</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>15 credits</strong> agreed for the batch</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Toma</strong> gets hive care from Sol</span>
+          </div>
+          <p><strong>Useful when:</strong> seasonal goods and local services can complement each other. <strong>Plan for:</strong> harvest timing, spoilage, storage and paid inputs like fuel or packaging.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">04 · MAIN STREET</p>
+          <h3>Local small businesses</h3>
+          <p class="scenario-analogy">Like a neighborhood directory where a service can lead to another service.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Juniper Print</strong> prints a café menu</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>25 credits</strong> are agreed</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>The printer</strong> hires a local courier</span>
+          </div>
+          <p><strong>Useful when:</strong> several businesses can regularly buy from one another. <strong>Plan for:</strong> demand may not balance evenly; keep ordinary cash sales and bookkeeping where needed.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">05 · NEIGHBORHOOD HELP</p>
+          <h3>Mutual-aid circles</h3>
+          <p class="scenario-analogy">Like a thank-you board that also remembers who has already given and received help.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Priya</strong> prepares meals for Alex</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>8 credits</strong> accepted for the help</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Priya</strong> gets sewing help from Jules</span>
+          </div>
+          <p><strong>Useful when:</strong> support is voluntary and people can say yes or no. <strong>Plan for:</strong> this is not an emergency-response service or a promise that a needed helper will be available.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">06 · TIME & SKILLS</p>
+          <h3>Volunteer and time exchange</h3>
+          <p class="scenario-analogy">Like swapping favors through a group notebook, with a rule the group chooses.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Bea</strong> helps Cal organize a shed</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>6 network units</strong> are agreed</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Bea</strong> uses them for tech tutoring</span>
+          </div>
+          <p><strong>Useful when:</strong> the group agrees how to value different tasks. <strong>Remember:</strong> a unit is not automatically one hour; choose the rule together and set the network’s decimal precision at creation.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">07 · SHARED SPACE</p>
+          <h3>Coworking and workshops</h3>
+          <p class="scenario-analogy">Like booking a shared bench and noting the favor in the same place.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Sam</strong> offers Ali a desk day</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>10 credits</strong> are accepted</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Sam</strong> gets printer repair from Jo</span>
+          </div>
+          <p><strong>Useful when:</strong> access can be scheduled among members. <strong>Plan for:</strong> a ledger does not manage room calendars, keys, insurance or equipment safety by itself.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">08 · LEARNING</p>
+          <h3>Tutoring and peer learning</h3>
+          <p class="scenario-analogy">Like a study group where members can trade different kinds of help.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Ling</strong> teaches Spanish to Tessa</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>8 credits</strong> are agreed for the lesson</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Ling</strong> gets instrument setup from Omar</span>
+          </div>
+          <p><strong>Useful when:</strong> learning is peer-to-peer and expectations are clear. <strong>Plan for:</strong> credentials, child-safety requirements and formal tuition records are outside the ledger’s role.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">09 · CULTURE & EVENTS</p>
+          <h3>Community events and arts</h3>
+          <p class="scenario-analogy">Like a backstage call sheet paired with a record of agreed exchanges.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Rui</strong> runs sound for an open mic</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>20 credits</strong> are agreed</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Rui</strong> hires poster artist Ada</span>
+          </div>
+          <p><strong>Useful when:</strong> artists and organizers have services to exchange. <strong>Plan for:</strong> venue hire, licensing, permits and performer wages may require separate arrangements.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">10 · REUSE</p>
+          <h3>Repair, reuse and circular goods</h3>
+          <p class="scenario-analogy">Like a community noticeboard for giving a second life to things and skills.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Jules</strong> repairs a chair for the Reuse Hub</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>15 credits</strong> are posted after agreement</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Jules</strong> books pickup with Erin</span>
+          </div>
+          <p><strong>Useful when:</strong> local repair and reuse services can substitute for some purchases. <strong>Plan for:</strong> waste rules, transport, parts and goods bought from outside the network.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">11 · RURAL SKILLS</p>
+          <h3>Rural and regional networks</h3>
+          <p class="scenario-analogy">Like a shared directory for people who live far apart but have useful skills.</p>
+          <div class="flow" aria-label="Example trade flow">
+            <span class="flow-node"><strong>Dara</strong> tunes Tom’s tractor</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>25 credits</strong> are agreed for the job</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Dara</strong> gets honey from Rae</span>
+          </div>
+          <p><strong>Useful when:</strong> a small group knows who offers what across a region. <strong>Plan for:</strong> travel, seasonal work and paid parts still need separate agreements.</p>
+        </article>
+
+        <article class="card feature-card">
+          <p class="eyebrow">12 · PRACTICE</p>
+          <h3>Internal simulations and training</h3>
+          <p class="scenario-analogy">Like a tabletop exercise where practice points show how a loop works.</p>
+          <div class="flow" aria-label="Example training flow">
+            <span class="flow-node"><strong>Trainer Rae</strong> runs a mock service scenario</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>5 demo units</strong> are recorded in a test network</span><span class="flow-arrow" aria-hidden="true">→</span>
+            <span class="flow-node"><strong>Rae</strong> uses them in Sol’s practice round</span>
+          </div>
+          <p><strong>Useful when:</strong> people need to rehearse proposals and postings. <strong>Plan for:</strong> keep practice data separate from live member accounts; demo units do not have real-world value.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="comparisons" class="section-pad" aria-labelledby="comparisons-title">
+      <div class="section-head">
+        <p class="eyebrow">A FAIR COMPARISON</p>
+        <h2 id="comparisons-title">Different tools solve different parts of the job</h2>
+        <p>These projects overlap with complementary currencies, time exchange or bookkeeping. The sketches show each project’s published focus; they are not feature rankings or claims about what any one group can configure.</p>
+      </div>
+
+      <div class="grid feature-grid">
+        <figure class="diagram card feature-card">
+          <svg viewBox="0 0 600 154" role="img" aria-labelledby="compare-circula-title compare-circula-desc">
+            <title id="compare-circula-title">Circula accepted trade diagram</title>
+            <desc id="compare-circula-desc">One member proposes a payment. The other member accepts. The service then records a paired debit and credit in one network ledger.</desc>
+            <rect x="10" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="85" y="72" text-anchor="middle" fill="#e6e8ec" font-size="17">Propose</text><text x="85" y="94" text-anchor="middle" fill="#8a929e" font-size="13">one member</text>
+            <path d="M165 75 H218" stroke="#4fb6c4" stroke-width="3" /><polygon points="218,69 230,75 218,81" fill="#4fb6c4" />
+            <rect x="232" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="307" y="72" text-anchor="middle" fill="#e6e8ec" font-size="17">Accept</text><text x="307" y="94" text-anchor="middle" fill="#8a929e" font-size="13">other member</text>
+            <path d="M387 75 H440" stroke="#4fb6c4" stroke-width="3" /><polygon points="440,69 452,75 440,81" fill="#4fb6c4" />
+            <rect x="454" y="40" width="136" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="522" y="69" text-anchor="middle" fill="#e6e8ec" font-size="16">Paired</text><text x="522" y="92" text-anchor="middle" fill="#7bc96f" font-size="14">ledger rows</text>
+          </svg>
+          <figcaption class="diagram-caption"><strong>Circula:</strong> a focused, self-hosted credit ledger. Each posting is an append-only double entry; trade proposals require the other party’s acceptance. <a href="https://github.com/djshellshoxxx/circula/blob/main/README.md">Project overview</a></figcaption>
+        </figure>
+
+        <figure class="diagram card feature-card">
+          <svg viewBox="0 0 600 154" role="img" aria-labelledby="compare-cyclos-title compare-cyclos-desc">
+            <title id="compare-cyclos-title">Cyclos published feature areas</title>
+            <desc id="compare-cyclos-desc">Cyclos documents multiple payment channels leading to payment features and account or currency configuration.</desc>
+            <rect x="10" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="85" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Channels</text><text x="85" y="92" text-anchor="middle" fill="#8a929e" font-size="13">web · SMS · app</text>
+            <path d="M165 75 H218" stroke="#e8532a" stroke-width="3" /><polygon points="218,69 230,75 218,81" fill="#e8532a" />
+            <rect x="232" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="307" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Payments</text><text x="307" y="92" text-anchor="middle" fill="#8a929e" font-size="13">many transaction types</text>
+            <path d="M387 75 H440" stroke="#e8532a" stroke-width="3" /><polygon points="440,69 452,75 440,81" fill="#e8532a" />
+            <rect x="454" y="40" width="136" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="522" y="68" text-anchor="middle" fill="#e6e8ec" font-size="15">Accounts &</text><text x="522" y="92" text-anchor="middle" fill="#8a929e" font-size="14">currencies</text>
+          </svg>
+          <figcaption class="diagram-caption"><strong>Cyclos:</strong> its feature pages describe broad payment channels, account options and configurable payment features. Compare it if those areas are central. <a href="https://www.cyclos.org/features/">Cyclos features</a></figcaption>
+        </figure>
+
+        <figure class="diagram card feature-card">
+          <svg viewBox="0 0 600 154" role="img" aria-labelledby="compare-ces-title compare-ces-desc">
+            <title id="compare-ces-title">Community Exchange System published model</title>
+            <desc id="compare-ces-desc">Community Exchange System users can publish offerings and wants, trade with one another, and connect between exchanges.</desc>
+            <rect x="10" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="85" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Offers & wants</text><text x="85" y="92" text-anchor="middle" fill="#8a929e" font-size="13">community listings</text>
+            <path d="M165 75 H218" stroke="#4fb6c4" stroke-width="3" /><polygon points="218,69 230,75 218,81" fill="#4fb6c4" />
+            <rect x="232" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="307" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Member trade</text><text x="307" y="92" text-anchor="middle" fill="#8a929e" font-size="13">agreed exchange</text>
+            <path d="M387 75 H440" stroke="#4fb6c4" stroke-width="3" /><polygon points="440,69 452,75 440,81" fill="#4fb6c4" />
+            <rect x="454" y="40" width="136" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="522" y="68" text-anchor="middle" fill="#e6e8ec" font-size="15">Exchange</text><text x="522" y="92" text-anchor="middle" fill="#8a929e" font-size="13">network</text>
+          </svg>
+          <figcaption class="diagram-caption"><strong>Community Exchange System:</strong> the project describes offers, wants and trading across community exchanges. Its own upgrade note says CES 2 work is based on Komunitin. <a href="https://www.community-exchange.org/docs/ces_concepts.html">CES concepts</a> · <a href="https://www.community-exchange.org/home/ces-upgrade/">CES upgrade note</a></figcaption>
+        </figure>
+
+        <figure class="diagram card feature-card">
+          <svg viewBox="0 0 600 154" role="img" aria-labelledby="compare-forge-title compare-forge-desc">
+            <title id="compare-forge-title">CommunityForge published focus</title>
+            <desc id="compare-forge-desc">CommunityForge describes software and websites for complementary currency groups, with members using a community exchange.</desc>
+            <rect x="10" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="85" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Group rules</text><text x="85" y="92" text-anchor="middle" fill="#8a929e" font-size="13">local currency</text>
+            <path d="M165 75 H218" stroke="#e8532a" stroke-width="3" /><polygon points="218,69 230,75 218,81" fill="#e8532a" />
+            <rect x="232" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="307" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Community</text><text x="307" y="92" text-anchor="middle" fill="#8a929e" font-size="13">exchange website</text>
+            <path d="M387 75 H440" stroke="#e8532a" stroke-width="3" /><polygon points="440,69 452,75 440,81" fill="#e8532a" />
+            <rect x="454" y="40" width="136" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="522" y="68" text-anchor="middle" fill="#e6e8ec" font-size="15">Member</text><text x="522" y="92" text-anchor="middle" fill="#8a929e" font-size="14">exchange</text>
+          </svg>
+          <figcaption class="diagram-caption"><strong>CommunityForge:</strong> its project site describes hosted or self-hosted websites and software for complementary-currency groups. <a href="https://communityforge.net/en/node/1087">CommunityForge overview</a></figcaption>
+        </figure>
+
+        <figure class="diagram card feature-card">
+          <svg viewBox="0 0 600 154" role="img" aria-labelledby="compare-time-title compare-time-desc">
+            <title id="compare-time-title">TimeOverflow published focus</title>
+            <desc id="compare-time-desc">TimeOverflow is described as a time-bank management system with offers, demands, members and hour payments.</desc>
+            <rect x="10" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="85" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Time bank</text><text x="85" y="92" text-anchor="middle" fill="#8a929e" font-size="13">member group</text>
+            <path d="M165 75 H218" stroke="#4fb6c4" stroke-width="3" /><polygon points="218,69 230,75 218,81" fill="#4fb6c4" />
+            <rect x="232" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="307" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Offers & needs</text><text x="307" y="92" text-anchor="middle" fill="#8a929e" font-size="13">hour-based exchange</text>
+            <path d="M387 75 H440" stroke="#4fb6c4" stroke-width="3" /><polygon points="440,69 452,75 440,81" fill="#4fb6c4" />
+            <rect x="454" y="40" width="136" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="522" y="68" text-anchor="middle" fill="#e6e8ec" font-size="15">Member</text><text x="522" y="92" text-anchor="middle" fill="#8a929e" font-size="14">time accounts</text>
+          </svg>
+          <figcaption class="diagram-caption"><strong>TimeOverflow:</strong> designed for time banks; its site describes member management, offers/demands, cheques and hour payments. <a href="https://www.timeoverflow.org/pages/about">TimeOverflow about</a></figcaption>
+        </figure>
+
+        <figure class="diagram card feature-card">
+          <svg viewBox="0 0 600 154" role="img" aria-labelledby="compare-gnucash-title compare-gnucash-desc">
+            <title id="compare-gnucash-title">GnuCash accounting model</title>
+            <desc id="compare-gnucash-desc">GnuCash documents balanced double-entry transactions moving money among accounts, supporting bookkeeping and reports.</desc>
+            <rect x="10" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="85" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Cash activity</text><text x="85" y="92" text-anchor="middle" fill="#8a929e" font-size="13">bank · card · cash</text>
+            <path d="M165 75 H218" stroke="#e8532a" stroke-width="3" /><polygon points="218,69 230,75 218,81" fill="#e8532a" />
+            <rect x="232" y="40" width="150" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="307" y="68" text-anchor="middle" fill="#e6e8ec" font-size="16">Balanced entries</text><text x="307" y="92" text-anchor="middle" fill="#8a929e" font-size="13">accounts & transfers</text>
+            <path d="M387 75 H440" stroke="#e8532a" stroke-width="3" /><polygon points="440,69 452,75 440,81" fill="#e8532a" />
+            <rect x="454" y="40" width="136" height="70" rx="12" fill="#171b22" stroke="#2a303a" stroke-width="2" /><text x="522" y="68" text-anchor="middle" fill="#e6e8ec" font-size="15">Books &</text><text x="522" y="92" text-anchor="middle" fill="#8a929e" font-size="14">reports</text>
+          </svg>
+          <figcaption class="diagram-caption"><strong>GnuCash:</strong> a double-entry accounting program that tracks money among accounts. It complements a community-credit ledger when conventional-money books are needed. <a href="https://gnucash.org/features.phtml?lang=en_US">GnuCash features</a></figcaption>
+        </figure>
+      </div>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Comparison of Circula with other exchange and accounting tools">
+        <table>
+          <caption>Start with the job you need done; tools may overlap and each group should check the current product details.</caption>
+          <thead>
+            <tr><th scope="col">Tool</th><th scope="col">Its published focus</th><th scope="col">Consider it when…</th><th scope="col">Circula’s narrower focus</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Circula</th>
+              <td>Self-hosted mutual-credit service: members propose and accept trades; the ledger records append-only double entries. <a href="https://github.com/djshellshoxxx/circula/blob/main/README.md">Repository overview</a></td>
+              <td>Your group wants a network-specific unit, explicit agreement before posting, and operators who can run the service and database.</td>
+              <td>A shared ledger for accepted member trades, with audit events and ledger verification.</td>
+            </tr>
+            <tr>
+              <th scope="row">Cyclos</th>
+              <td>Payment software with web and mobile channels, multiple currencies, transaction options and marketplace features. <a href="https://www.cyclos.org/features/">Official feature list</a></td>
+              <td>You need to assess a broad configurable payment system, its channels, deployment and license options. Product terms vary by Cyclos edition. <a href="https://www.cyclos.org/products/">Product overview</a></td>
+              <td>Circula focuses on a small, self-hosted credit ledger and member-approved trade postings.</td>
+            </tr>
+            <tr>
+              <th scope="row">Community Exchange System</th>
+              <td>Community-exchange concepts include offers, wants, member trades and links among exchanges. CES publishes an ongoing CES 2 upgrade based on Komunitin. <a href="https://www.community-exchange.org/docs/ces_concepts.html">CES concepts</a> · <a href="https://www.community-exchange.org/home/ces-upgrade/">Upgrade note</a></td>
+              <td>Listings, community exchange activity or connections among exchanges are central to your project.</td>
+              <td>Circula is a ledger service; this page does not present it as a marketplace or cross-exchange network.</td>
+            </tr>
+            <tr>
+              <th scope="row">CommunityForge</th>
+              <td>The project describes software and hosted or self-hosted websites for complementary-currency groups. <a href="https://communityforge.net/en/node/1087">Project overview</a></td>
+              <td>You want to explore a community exchange website and complementary-currency support.</td>
+              <td>Circula emphasizes paired postings, proposal consent and ledger verification.</td>
+            </tr>
+            <tr>
+              <th scope="row">TimeOverflow</th>
+              <td>A time-bank management system with member profiles, offers/demands and hour payments. <a href="https://www.timeoverflow.org/pages/about">Project overview</a></td>
+              <td>Your group is specifically organizing a time bank and wants to compare timebank-focused workflows.</td>
+              <td>Circula stores a network’s agreed amount; it does not make one hour equal one credit by default.</td>
+            </tr>
+            <tr>
+              <th scope="row">GnuCash</th>
+              <td>Double-entry accounting software that records money transfers among accounts and supports reports. <a href="https://gnucash.org/features.phtml?lang=en_US">Official features</a></td>
+              <td>You need conventional-money bookkeeping for an individual or organization.</td>
+              <td>Circula records community-unit exchanges; it is not presented as a replacement for cash accounting or statutory reporting.</td>
+            </tr>
+            <tr>
+              <th scope="row">A spreadsheet or paper ledger</th>
+              <td>A familiar record that a group can adapt to its own tracking method.</td>
+              <td>You want a small manual trial and have a clear way to track agreement, corrections and access.</td>
+              <td>Circula supplies a service workflow and ledger checks; it also adds setup and operating responsibilities.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">This comparison describes published focus, not feature parity. It does not assess security, uptime, legal status or support quality across products.</p>
+    </section>
+
+    <section id="chooser" class="section-pad" aria-labelledby="chooser-title">
+      <div class="section-head">
+        <p class="eyebrow">A QUICK CHOOSER</p>
+        <h2 id="chooser-title">Which kind of tool should you explore first?</h2>
+        <p>Start with your main job. These paths are prompts for evaluation, not endorsements.</p>
+      </div>
+      <div class="decision" aria-label="Choose a starting tool based on your main need">
+        <div class="lane">
+          <h3>Do you need books for bank money, cards, bills or ordinary cash transactions?</h3>
+          <div class="branch">
+            <div class="flow-node"><strong>Yes</strong><p>Look at an accounting tool such as <a href="https://gnucash.org/">GnuCash</a>, and get qualified help for reporting obligations.</p></div>
+            <div class="flow-node"><strong>No</strong><p>Continue: the primary need may be a community exchange.</p></div>
+          </div>
+        </div>
+        <div class="lane">
+          <h3>Are public offers, wants, member directories or broader payment channels central?</h3>
+          <div class="branch">
+            <div class="flow-node"><strong>Yes</strong><p>Compare the published scope of <a href="https://www.community-exchange.org/docs/ces_concepts.html">CES</a>, <a href="https://communityforge.net/en/node/1087">CommunityForge</a> or <a href="https://www.cyclos.org/features/">Cyclos</a>.</p></div>
+            <div class="flow-node"><strong>No</strong><p>Continue: a narrower ledger may fit.</p></div>
+          </div>
+        </div>
+        <div class="lane">
+          <h3>Is your group specifically organized around exchanging time?</h3>
+          <div class="branch">
+            <div class="flow-node"><strong>Yes</strong><p>Explore the timebank-focused workflows described by <a href="https://www.timeoverflow.org/pages/about">TimeOverflow</a>.</p></div>
+            <div class="flow-node"><strong>No</strong><p>Continue: decide how your group will describe its own unit.</p></div>
+          </div>
+        </div>
+        <div class="lane">
+          <h3>Do you want a self-hosted service for member-approved trades in one network?</h3>
+          <div class="branch">
+            <div class="flow-node"><strong>Yes</strong><p>Try Circula’s <a href="sandbox.html">sandbox</a>, then review the <a href="setup.html">setup guide</a> and operating needs.</p></div>
+            <div class="flow-node"><strong>Not sure</strong><p>Map who will participate, what they can offer, how agreements work and who will operate the service.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" aria-labelledby="tradeoffs-title">
+      <div class="section-head">
+        <p class="eyebrow">FIT & LIMITS</p>
+        <h2 id="tradeoffs-title">A local ledger needs local agreements</h2>
+      </div>
+      <div class="grid feature-grid">
+        <article class="card">
+          <h3>It may fit when…</h3>
+          <ul>
+            <li>People already know what they can offer and what they would use.</li>
+            <li>The group can agree a unit, credit limits, participation rules and a way to handle disagreements.</li>
+            <li>An operator can set up and maintain one Go service and its SQLite database, including security, backups and upgrades.</li>
+            <li>Members want a record of consent and balanced postings for trades in the network.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>It may not fit when…</h3>
+          <ul>
+            <li>People need guaranteed cash redemption, a market price, loans or a substitute for wages.</li>
+            <li>You need emergency response, regulated medical care, tax compliance or conventional payment processing.</li>
+            <li>The group needs external cash accounting, formal bookkeeping or banking features from the same tool.</li>
+            <li>No one can take responsibility for setup, governance, member support and the ongoing service.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="callout"><strong>Keep the boundary clear:</strong> credits are recorded as network-specific accounting units. Do not promise that they can be sold, cashed out or used for essential services; settle external bills and formal obligations through the appropriate systems.</p>
+    </section>
+
+    <section id="faq" class="section-pad" aria-labelledby="faq-title">
+      <div class="section-head">
+        <p class="eyebrow">COMMON QUESTIONS</p>
+        <h2 id="faq-title">FAQ</h2>
+      </div>
+      <div class="grid feature-grid">
+        <article class="card"><h3>Are credits money?</h3><p>They are accounting units inside a network. The repository says they have no value outside that network and are not guaranteed to be accepted. Treat each trade as a voluntary agreement.</p></article>
+        <article class="card"><h3>Does one credit always mean one hour?</h3><p>No. A group may choose an hour-based rule, a task-based rule or another shared unit. The software does not automatically equate one hour with one credit. The network’s decimal precision is chosen when the network is created and then fixed.</p></article>
+        <article class="card"><h3>When does a trade appear in the ledger?</h3><p>After the other party accepts the proposal. An open proposal may reserve capacity for a payment, but it is not a posted trade. An incoming payment request still needs the payer’s agreement.</p></article>
+        <article class="card"><h3>Can members turn credits into cash?</h3><p>There is no guaranteed redemption or cash-out promise. Members can only use credits for offers they choose to accept under their group’s rules.</p></article>
+        <article class="card"><h3>Is this a blockchain or investment token?</h3><p>The model here is a network ledger stored by a self-hosted service. It has no token price or investment promise. The point is to record accepted exchanges, not speculate on a token.</p></article>
+        <article class="card"><h3>Does it replace accounting or regulated services?</h3><p>No. Keep ordinary cash records and any legally required accounts in suitable systems. This page does not present Circula as wage payment, a lending product, tax software, regulated money service or emergency-care system.</p></article>
+        <article class="card"><h3>What does self-hosted mean for the group?</h3><p>Your operator runs the application and database, secures access, arranges HTTPS for remote use, keeps backups and plans upgrades. The <a href="setup.html">setup guide</a> explains the local walkthrough.</p></article>
+        <article class="card"><h3>Will every member always find something to spend credits on?</h3><p>No. The software records balances; it cannot create useful offers or guarantee that members will want what is available. Begin with a small group and realistic expectations.</p></article>
+      </div>
+    </section>
+
+    <section id="glossary" class="section-pad" aria-labelledby="glossary-title">
+      <div class="section-head">
+        <p class="eyebrow">PLAIN WORDS</p>
+        <h2 id="glossary-title">Glossary</h2>
+      </div>
+      <dl class="grid feature-grid">
+        <div class="card"><dt>Credit unit</dt><dd>The amount label a network uses to record value exchanged among its participants. It is not automatically cash or an hour.</dd></div>
+        <div class="card"><dt>Mutual credit</dt><dd>A group accounting arrangement where a member can have a positive or negative balance under shared rules; trades can connect people who do not trade directly with one another.</dd></div>
+        <div class="card"><dt>Proposal</dt><dd>A suggested trade waiting for the other party to agree. A proposal is not yet a ledger posting.</dd></div>
+        <div class="card"><dt>Paired entry</dt><dd>The two equal-and-opposite account changes for one posted trade. One member’s balance moves down while the other’s moves up.</dd></div>
+        <div class="card"><dt>Append-only ledger</dt><dd>A record that adds postings rather than silently rewriting earlier ones. Corrections need their own recorded action.</dd></div>
+        <div class="card"><dt>Network</dt><dd>The group whose policies, members and balances share one set of accounting rules.</dd></div>
+        <div class="card"><dt>Credit limit</dt><dd>A network rule that caps how far an account may go below zero. It helps the group decide how much unpaid exchange it is willing to record.</dd></div>
+      </dl>
+    </section>
+
+    <section id="credits" class="section-pad" aria-labelledby="credits-title">
+      <div class="section-head">
+        <p class="eyebrow">SOURCES & ATTRIBUTION</p>
+        <h2 id="credits-title">Where these claims and components come from</h2>
+        <p>Comparison facts link to each project’s own pages. The repository’s generated dependency manifest lists runtime modules and their licenses; it does not set Circula’s product license.</p>
+      </div>
+      <div class="grid feature-grid">
+        <article class="card"><h3>Circula behavior</h3><p>Checked against the repository’s <a href="https://github.com/djshellshoxxx/circula/blob/main/README.md">README</a>, <a href="setup.html">demo notes</a> and product specifications. The interactive sandbox is a fictional browser simulation, separate from the Go service.</p></article>
+        <article class="card"><h3>Runtime dependencies</h3><p>The generated <a href="https://github.com/djshellshoxxx/circula/blob/main/docs/legal/DEPENDENCIES.md">dependency manifest</a> identifies modules linked into the Go binary and their licenses. It does not decide the license for Circula itself.</p></article>
+        <article class="card"><h3>Testing and build tools</h3><p>Playwright and axe-core support end-to-end accessibility checks; they are test tooling, not runtime features of the Circula service or this static page.</p></article>
+        <article class="card"><h3>Comparison projects</h3><p>Cyclos, CES, CommunityForge, TimeOverflow and GnuCash are named as comparison references, not as sources of copied code. Their published features are linked near the comparisons above.</p></article>
+      </div>
+      <p class="callout"><strong>Project license status:</strong> Circula’s own product license is marked undecided in its <a href="https://github.com/djshellshoxxx/circula/blob/main/docs/legal/DEPENDENCIES.md">dependency manifest</a>. An upstream dependency license does not license Circula or imply permission to redistribute Circula. Review the project’s own licensing decision before reuse.</p>
+    </section>
+
+    <section class="section-pad" aria-labelledby="next-title">
+      <div class="card feature-card">
+        <p class="eyebrow">NEXT STEP</p>
+        <h2 id="next-title">Try a tiny, fictional network first</h2>
+        <p>Use the sandbox to see a proposal, an acceptance and paired entries. Then decide whether the real group can agree on rules and support its own service.</p>
+        <div class="hero-actions">
+          <a class="button" href="sandbox.html">Open the sandbox</a>
+          <a class="button button--secondary" href="setup.html">Read setup and operations</a>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><strong>Circula</strong><small>COMMUNITY CREDIT LEDGER / CIRCUIT DRIFT LABS</small></div>
+      <p>For groups exploring member-approved exchange within a local network.</p>
+      <a class="button button--small" href="sandbox.html">Try the sandbox <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>Fictional examples · Network credits are not cash</span>
+      <nav aria-label="Footer navigation">
+        <a href="./">Overview</a>
+        <a href="guide.html">Visual guide</a>
+        <a href="examples.html">Examples</a>
+        <a href="setup.html">Setup</a>
+        <a href="sandbox.html">Sandbox</a>
+        <a href="https://github.com/djshellshoxxx/circula">Source repository</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

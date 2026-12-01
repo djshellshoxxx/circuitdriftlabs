@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f2">
+  <title>Circula — network demo</title>
+  <meta name="description" content="Try fictional Circula community trades: propose, switch member, accept, and see equal and opposite ledger entries. A Circuit Drift Labs browser sandbox.">
+  <link rel="icon" href="cld-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cld-sandbox.css">
+
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://djshellshoxxx.github.io/circuitdriftlabs/circula/sandbox.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Circula — network demo">
+  <meta property="og:description" content="Try fictional Circula community trades: propose, switch member, accept, and see equal and opposite ledger entries. A Circuit Drift Labs browser sandbox.">
+  <meta property="og:url" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/sandbox.html">
+  <meta property="og:site_name" content="Circuit Drift Labs">
+  <meta property="og:image" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/social-card.png">
+  <meta property="og:image:alt" content="Circula: community trades, clear consent and a balanced ledger">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Circula — network demo">
+  <meta name="twitter:description" content="Try fictional Circula community trades: propose, switch member, accept, and see equal and opposite ledger entries. A Circuit Drift Labs browser sandbox.">
+  <meta name="twitter:image" content="https://djshellshoxxx.github.io/circuitdriftlabs/circula/social-card.png">
+  <script type="application/ld+json" data-showcase-seo>{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/sandbox.html","url":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/sandbox.html","name":"Circula — network demo","description":"Try fictional Circula community trades: propose, switch member, accept, and see equal and opposite ledger entries. A Circuit Drift Labs browser sandbox.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Circuit Drift Labs","url":"https://djshellshoxxx.github.io/circuitdriftlabs/"},"about":{"@type":"SoftwareSourceCode","name":"Circula","codeRepository":"https://github.com/djshellshoxxx/circula","programmingLanguage":"Go"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Circuit Drift Labs","item":"https://djshellshoxxx.github.io/circuitdriftlabs/"},{"@type":"ListItem","position":2,"name":"Circula","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/"},{"@type":"ListItem","position":3,"name":"Interactive sandbox","item":"https://djshellshoxxx.github.io/circuitdriftlabs/circula/sandbox.html"}]}]}</script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview" aria-label="Circula demo home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>circula<span class="brand-dot">.</span><small>NETWORK DEMO</small></span>
+      </a>
+      <div class="network-switcher">
+        <span class="network-icon" aria-hidden="true">H</span>
+        <span><strong>Harbor Commons</strong><small>Sample network</small></span>
+        <span class="chevron" aria-hidden="true">⌄</span>
+      </div>
+      <p class="nav-caption">WORKSPACE</p>
+      <nav class="primary-nav" aria-label="Demo sections">
+        <button class="nav-link active" type="button" data-view="overview" aria-current="page"><span class="nav-icon" aria-hidden="true">◫</span>Overview</button>
+        <button class="nav-link" type="button" data-view="trades"><span class="nav-icon" aria-hidden="true">↗</span>Trades<span class="nav-count" id="open-count">0</span></button>
+        <button class="nav-link" type="button" data-view="ledger"><span class="nav-icon" aria-hidden="true">▤</span>Ledger</button>
+        <button class="nav-link" type="button" data-view="guide"><span class="nav-icon" aria-hidden="true">⌘</span>How it works</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="local-card"><span class="local-dot"></span><span><strong>Local simulation</strong><small>Changes stay in this browser</small></span></div>
+        <div class="sidebar-foot">Circula prototype<br>Sample data · Not connected to a service</div>
+      </div>
+    </aside>
+
+    <main class="main-shell">
+      <nav class="showcase-return" aria-label="Showcase and lab"><a href="./">← Circula showcase</a><a href="guide.html">Visual feature guide</a><a href="setup.html">Setup &amp; use</a><a href="https://djshellshoxxx.github.io/circuitdriftlabs/">Circuit Drift Labs ↗</a></nav>
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Harbor Commons</span><span aria-hidden="true">/</span><strong id="crumb-title">Overview</strong></div>
+        <div class="top-actions">
+          <label class="actor-label" for="actor-select">ACTING AS</label>
+          <select id="actor-select" aria-label="Acting member"></select>
+          <button class="reset-button" id="reset-button" type="button" title="Reset all sample activity">↻ <span>Reset demo</span></button>
+          <span class="avatar" id="actor-avatar" aria-hidden="true">M</span>
+        </div>
+      </header>
+
+      <div class="demo-banner" role="note">
+        <span class="banner-mark" aria-hidden="true">i</span>
+        <p><strong>Interactive sample only.</strong> This page uses fictional members and browser storage; it does not contact a Circula server or represent money.</p>
+        <span class="banner-tag">OFFLINE DEMO</span>
+      </div>
+
+      <section class="page-view" id="view-overview" data-page="overview">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow" id="today-label">HARBOR COMMONS · SAMPLE NETWORK</p>
+            <h1>Credit moves when people agree.</h1>
+            <p class="lead">Propose a trade, see what is held, and follow the paired entries when the other member accepts.</p>
+          </div>
+          <div class="hero-stamp"><span class="stamp-ring">HC</span><span><b>3 members</b><small>one shared ledger</small></span></div>
+        </div>
+
+        <div class="overview-grid">
+          <div class="main-column">
+            <section class="panel proposal-panel" aria-labelledby="proposal-heading">
+              <div class="panel-heading">
+                <div><p class="eyebrow">NEW TRADE</p><h2 id="proposal-heading">Make a proposal</h2></div>
+                <span class="step-chip"><span>01</span> Propose</span>
+              </div>
+              <p class="panel-intro">Choose the other member and amount. Both people can review the same proposal; nothing posts until it is accepted.</p>
+              <form id="proposal-form">
+                <div class="form-row two-col">
+                  <label class="field-label">Send to
+                    <select id="counterparty-select" required></select>
+                  </label>
+                  <label class="field-label">Trade direction
+                    <select id="direction-select">
+                      <option value="pay">I will pay</option>
+                      <option value="request">Request payment</option>
+                    </select>
+                  </label>
+                </div>
+                <div class="form-row two-col amount-row">
+                  <label class="field-label">Amount <span class="minor-label">in sample credits</span>
+                    <div class="amount-wrap"><span aria-hidden="true">CR</span><input id="amount-input" type="number" min="0.01" max="500" step="0.01" value="25.00" inputmode="decimal" required></div>
+                  </label>
+                  <div class="available-preview" id="available-preview"></div>
+                </div>
+                <label class="field-label note-field">Note <span class="minor-label">optional · 160 characters</span>
+                  <input id="note-input" type="text" maxlength="160" placeholder="What are the credits for?">
+                </label>
+                <div class="form-footer">
+                  <p class="direction-note" id="direction-note"></p>
+                  <button class="primary-button" type="submit">Create proposal <span aria-hidden="true">↗</span></button>
+                </div>
+                <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+              </form>
+            </section>
+
+            <section class="example-strip" aria-label="Guided example">
+              <div class="example-number">A</div>
+              <div class="example-copy"><p class="eyebrow">GUIDED EXAMPLE</p><h3>Watch a payment move through the ledger</h3><p>Maya proposes 25.00 credits to Leo. Switch to Leo to accept and see two offsetting entries.</p></div>
+              <button class="text-button" id="fill-example" type="button">Fill example <span aria-hidden="true">→</span></button>
+            </section>
+
+            <section class="panel accounts-panel" aria-labelledby="accounts-heading">
+              <div class="panel-heading compact-heading"><div><p class="eyebrow">SAMPLE MEMBERS</p><h2 id="accounts-heading">Account snapshot</h2></div><span class="soft-chip">Credits · not cash</span></div>
+              <div class="account-grid" id="account-grid"></div>
+            </section>
+          </div>
+
+          <aside class="side-column">
+            <section class="panel pending-panel" aria-labelledby="pending-heading">
+              <div class="panel-heading compact-heading"><div><p class="eyebrow">NEEDS AN ANSWER</p><h2 id="pending-heading">Open proposals</h2></div><span class="count-bubble" id="pending-count">0</span></div>
+              <div id="pending-list" class="pending-list"></div>
+              <button class="quiet-button" type="button" data-go-view="trades">View all trades <span aria-hidden="true">→</span></button>
+            </section>
+            <section class="panel activity-panel" aria-labelledby="activity-heading">
+              <div class="panel-heading compact-heading"><div><p class="eyebrow">RECENT CHANGES</p><h2 id="activity-heading">Activity</h2></div><span class="activity-pulse" aria-hidden="true"></span></div>
+              <div id="activity-list" class="activity-list"></div>
+            </section>
+            <div class="tip-card"><span class="tip-icon" aria-hidden="true">✳</span><div><strong>Built for consent</strong><p>A request does not tie up another member’s available credit. Capacity is checked again when they choose to accept.</p><button class="inline-link" type="button" data-go-view="guide">See the flow <span aria-hidden="true">→</span></button></div></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page-view hidden" id="view-trades" data-page="trades">
+        <div class="page-title-row"><div><p class="eyebrow">PROPOSALS & SETTLEMENT</p><h1>Trades</h1><p class="lead">See who proposed each trade and take the action available to the current member.</p></div><button class="primary-button" type="button" data-go-view="overview">New proposal <span aria-hidden="true">＋</span></button></div>
+        <div class="panel trades-panel"><div class="table-toolbar"><div><strong>All proposals</strong><span id="trade-summary">No activity yet</span></div><label class="filter-label">SHOW <select id="trade-filter"><option value="all">All statuses</option><option value="proposed">Open</option><option value="completed">Completed</option><option value="declined">Declined</option><option value="cancelled">Withdrawn</option></select></label></div><div class="trade-list" id="trade-list"></div></div>
+        <p class="subtle-note">A proposal can be accepted or declined only by the other member. The proposer can withdraw it while it remains open.</p>
+      </section>
+
+      <section class="page-view hidden" id="view-ledger" data-page="ledger">
+        <div class="page-title-row"><div><p class="eyebrow">APPEND-ONLY POSTINGS</p><h1>Ledger</h1><p class="lead">Accepted trades create one negative payer entry and one equal positive payee entry.</p></div><span class="ledger-mark">∑ &nbsp; NET = 0</span></div>
+        <section class="ledger-summary" id="ledger-summary"></section>
+        <div class="panel ledger-panel"><div class="table-toolbar"><div><strong>Posted entries</strong><span>Sample ledger · amounts in credits</span></div><span class="verified-chip"><i></i>Pairs offset</span></div><div class="table-scroll"><table><thead><tr><th>ENTRY</th><th>TRADE</th><th>MEMBER</th><th>ROLE</th><th class="number-cell">CHANGE</th><th>TIME</th></tr></thead><tbody id="ledger-body"></tbody></table></div></div>
+        <p class="subtle-note">Open, declined, and withdrawn proposals have no ledger entries. This sample does not implement the real service’s full audit log or ledger verification.</p>
+      </section>
+
+      <section class="page-view hidden" id="view-guide" data-page="guide">
+        <div class="page-title-row"><div><p class="eyebrow">A SHORT WALKTHROUGH</p><h1>How Circula works</h1><p class="lead">An agreement becomes a pair of ledger entries. Proposals keep consent in the loop.</p></div><span class="soft-chip">Network credit accounting</span></div>
+        <section class="panel architecture-panel" aria-labelledby="architecture-heading">
+          <div class="panel-heading"><div><p class="eyebrow">SYSTEM ARCHITECTURE</p><h2 id="architecture-heading">The demo and service are separate</h2></div><span class="soft-chip">Local browser · self-hosted Go</span></div>
+          <p class="panel-intro">The sample interface below simulates a few rules in your browser. The real Circula service handles member requests, applies policy, and stores ledger and audit records.</p>
+          <div class="architecture-diagram" role="img" aria-label="This offline demo runs in the browser and saves sample state to that browser only. Separately, real members use Circula's web UI or JSON API, which reaches the Go HTTP service, its domain and service rules, then the SQLite repository containing ledger and audit records. The real service also has a verify-ledger command.">
+            <div class="architecture-lane demo-lane"><div class="lane-label">THIS WALKTHROUGH</div><div class="arch-node demo-node"><span class="arch-tag">OFFLINE SAMPLE</span><strong>Demo page</strong><small>Fictional members and simulated trades</small></div><svg class="arch-arrow" viewBox="0 0 32 12" aria-hidden="true"><path d="M1 6h27m-6-5 6 5-6 5"/></svg><div class="arch-node demo-node"><span class="arch-tag">LOCAL ONLY</span><strong>Browser storage</strong><small>Sample state for this browser profile</small></div><div class="not-connected">NOT CONNECTED TO SERVICE</div></div>
+            <div class="architecture-divider"><span>SEPARATE SYSTEM</span></div>
+            <div class="architecture-lane service-lane"><div class="lane-label">REAL SELF-HOSTED SERVICE</div><div class="arch-node"><span class="arch-tag">MEMBERS</span><strong>Web UI / API</strong><small>Signed-in network members</small></div><svg class="arch-arrow" viewBox="0 0 32 12" aria-hidden="true"><path d="M1 6h27m-6-5 6 5-6 5"/></svg><div class="arch-node"><span class="arch-tag">HTTP</span><strong>Circula server</strong><small>Web pages and JSON API</small></div><svg class="arch-arrow" viewBox="0 0 32 12" aria-hidden="true"><path d="M1 6h27m-6-5 6 5-6 5"/></svg><div class="arch-node"><span class="arch-tag">RULES</span><strong>Domain + services</strong><small>Consent, capacity, network policy</small></div><svg class="arch-arrow" viewBox="0 0 32 12" aria-hidden="true"><path d="M1 6h27m-6-5 6 5-6 5"/></svg><div class="arch-node storage-node"><span class="arch-tag">PERSISTED</span><strong>SQLite store</strong><small>Double-entry ledger and hash-chained audit</small></div></div>
+          </div>
+          <div class="architecture-foot"><span><i class="architecture-dot demo-dot"></i>Only the demo page is part of this local walkthrough.</span><span><i class="architecture-dot service-dot"></i>The real service includes a <code>circula verify-ledger</code> command to recompute ledger invariants.</span></div>
+        </section>
+        <section class="panel diagram-panel" aria-labelledby="flow-heading">
+          <div class="panel-heading"><div><p class="eyebrow">THE TRADE LIFECYCLE</p><h2 id="flow-heading">From proposal to posting</h2></div><span class="step-chip"><span>02</span> Accept</span></div>
+          <p class="panel-intro">The person who receives a proposal chooses whether to accept. Capacity is held only when the payer created the proposal.</p>
+          <div class="flow-diagram" role="img" aria-label="A proposer sends a proposal. If the payer proposed, their capacity is reserved. The other member accepts; two equal and opposite entries post. Decline or withdrawal creates no entries.">
+            <div class="flow-node"><span class="flow-icon">01</span><strong>Propose</strong><small>One member names an amount and the other member.</small></div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-node reserve-node"><span class="flow-icon">02</span><strong>Reserve if payer agrees</strong><small>A payer’s own proposal holds capacity. An incoming request holds none.</small></div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-node"><span class="flow-icon">03</span><strong>Other member decides</strong><small>Accept, decline, or wait. Proposer may withdraw.</small></div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-node post-node"><span class="flow-icon">04</span><strong>Post a balanced pair</strong><small>Acceptance moves the same amount between both accounts.</small></div>
+          </div>
+          <div class="diagram-footnotes"><span><i class="legend-dot held"></i>Reserved capacity appears in the available-credit calculation.</span><span><i class="legend-dot none"></i>Decline and withdrawal release a reservation; neither posts entries.</span></div>
+        </section>
+        <section class="panel double-entry-panel" aria-labelledby="pair-heading">
+          <div class="panel-heading"><div><p class="eyebrow">DOUBLE ENTRY</p><h2 id="pair-heading">One trade, two sides</h2></div><span class="balanced-label">✓ balanced</span></div>
+          <div class="entry-diagram" role="img" aria-label="Example: 25 credits move from Maya to Leo. Maya's balance changes by minus 25 and Leo's by plus 25. The changes sum to zero.">
+            <div class="entry-side payer-side"><span class="entry-role">PAYER · MAYA</span><div class="entry-line"><span class="entry-sign">−</span><strong>25.00</strong><span>credits</span></div><div class="balance-track"><span class="track-fill payer-fill"></span></div><small>Account balance decreases</small></div>
+            <div class="entry-connector"><span>same trade</span><b aria-hidden="true">⇄</b></div>
+            <div class="entry-side payee-side"><span class="entry-role">PAYEE · LEO</span><div class="entry-line"><span class="entry-sign">+</span><strong>25.00</strong><span>credits</span></div><div class="balance-track"><span class="track-fill payee-fill"></span></div><small>Account balance increases</small></div>
+          </div>
+          <div class="sum-rule"><span>−25.00</span><span>+</span><span>+25.00</span><span>=</span><strong>0.00</strong><small>Net change across both accounts</small></div>
+        </section>
+        <section class="guide-details">
+          <article class="guide-card"><span class="guide-index">01</span><div><h3>Available credit</h3><p>For this demo, a member’s available amount is <code>balance + credit limit − reserved outgoing proposals</code>. Credits are internal accounting units. The limit does not make them cash.</p></div></article>
+          <article class="guide-card"><span class="guide-index">02</span><div><h3>Requests and consent</h3><p>A payment request is checked against the payer’s capacity when created, but it does not reserve that capacity. The payer is checked again if they accept; a request may remain open if capacity has changed.</p></div></article>
+          <article class="guide-card"><span class="guide-index">03</span><div><h3>What this page leaves out</h3><p>This simulation omits sign-in, network policy, audit chain, dispute handling, expiry, and database persistence. Its local sample storage and actions are separate from the real Go service.</p></div></article>
+        </section>
+      </section>
+
+      <footer class="page-footer"><span>Circula local demo</span><span>Fictional data · credit units · no service connection</span><a href="setup.html">Setup and real service notes ↗</a></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="model.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

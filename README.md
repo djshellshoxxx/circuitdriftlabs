@@ -53,6 +53,8 @@ Repositories currently indexed:
 
 ## Development wings
 
+- [Circula](https://djshellshoxxx.github.io/circuitdriftlabs/circula/) — community-credit visual showcase, role workflows, issue flowcharts, examples, project credits and an interactive fictional sandbox. The real Go service runs separately.
+
 - [Crypto Libertarian](https://djshellshoxxx.github.io/circuitdriftlabs/development/crypto-libertarian/) — experimental privacy and civic software, featuring [QuietVote](https://github.com/djshellshoxxx/quietvote). QuietVote remains a draft, unaudited, and not ready for real votes; a hosted demo is not live.
 
 ## Site design

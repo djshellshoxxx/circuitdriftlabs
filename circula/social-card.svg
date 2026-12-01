@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Circula — Credit moves by agreement</title>
+  <desc id="desc">A Circuit Drift Labs project about community credit accounting. A technical network diagram shows three members connected by orange and teal exchange paths around the equation net change equals zero.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#252c35" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8532a" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#4fb6c4" stop-opacity=".08"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#e8532a"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#4fb6c4"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="630" fill="#0e1116"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity=".65"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <path d="M0 26 26 0h44" fill="none" stroke="#e8532a" stroke-width="2"/>
+  <path d="M46 58h30v-12h24M46 74h42v-12h30M46 90h54v-12h24" fill="none" stroke="#4fb6c4" stroke-width="2"/>
+  <text x="142" y="75" fill="#e6e8ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">CIRCUIT DRIFT LABS</text>
+  <text x="142" y="100" fill="#8a929e" font-family="Consolas,monospace" font-size="11" letter-spacing="1">DEVELOPMENT WING / COMMUNITY INFRASTRUCTURE</text>
+  <path d="M845 72h273M1046 72h72v72M1100 72v-25" fill="none" stroke="#2a303a" stroke-width="1"/>
+  <circle cx="1100" cy="47" r="4" fill="#e8532a"/>
+  <text x="1118" y="76" fill="#8a929e" font-family="Consolas,monospace" font-size="10" letter-spacing="1">FIELD / 001</text>
+
+  <text x="64" y="235" fill="#4fb6c4" font-family="Consolas,monospace" font-size="13" letter-spacing="2">A SAMPLE COOPERATIVE LEDGER</text>
+  <text x="60" y="322" fill="#e6e8ec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-4">Credit moves</text>
+  <text x="60" y="405" fill="#b0b7c1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="600" letter-spacing="-4">by agreement.</text>
+  <text x="65" y="466" fill="#8a929e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21">Consent first. Paired entries. Net change stays at zero.</text>
+  <path d="M64 526h45" stroke="#e8532a" stroke-width="4"/>
+  <text x="124" y="532" fill="#8a929e" font-family="Consolas,monospace" font-size="12" letter-spacing="1">FICTIONAL SAMPLE / CREDITS ARE NOT MONEY</text>
+
+  <g transform="translate(870 300)">
+    <path d="M-116-112C-2-128 86-81 112-8" fill="none" stroke="#e8532a" stroke-width="2" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+    <path d="M96 40C57 112-31 137-104 83" fill="none" stroke="#4fb6c4" stroke-width="2" stroke-dasharray="7 7" marker-end="url(#arrow-teal)"/>
+    <path d="M-140 55C-178-12-159-76-117-105" fill="none" stroke="#7bc96f" stroke-width="2" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+    <g>
+      <circle cx="-128" cy="-126" r="35" fill="#17212a" stroke="#e8532a" stroke-width="2"/>
+      <text x="-128" y="-120" fill="#e6e8ec" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">M</text>
+      <text x="-128" y="-77" fill="#8a929e" text-anchor="middle" font-family="Consolas,monospace" font-size="9" letter-spacing="1">MAYA</text>
+    </g>
+    <g>
+      <circle cx="132" cy="8" r="35" fill="#17212a" stroke="#4fb6c4" stroke-width="2"/>
+      <text x="132" y="14" fill="#e6e8ec" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">L</text>
+      <text x="132" y="57" fill="#8a929e" text-anchor="middle" font-family="Consolas,monospace" font-size="9" letter-spacing="1">LEO</text>
+    </g>
+    <g>
+      <circle cx="-133" cy="108" r="35" fill="#17212a" stroke="#4fb6c4" stroke-width="2"/>
+      <text x="-133" y="114" fill="#e6e8ec" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">N</text>
+      <text x="-133" y="157" fill="#8a929e" text-anchor="middle" font-family="Consolas,monospace" font-size="9" letter-spacing="1">NIA</text>
+    </g>
+    <circle cx="2" cy="0" r="38" fill="#11161d" stroke="#2a303a"/>
+    <text x="2" y="6" fill="#7bc96f" text-anchor="middle" font-family="Consolas,monospace" font-size="17" font-weight="700">Σ0</text>
+  </g>
+  <path d="M1116 590h20v-20h20" fill="none" stroke="#e8532a" stroke-width="2"/>
+  <text x="1078" y="604" fill="#8a929e" text-anchor="end" font-family="Consolas,monospace" font-size="10" letter-spacing="1">CIRCUIT DRIFT LABS / 2026</text>
+</svg>
