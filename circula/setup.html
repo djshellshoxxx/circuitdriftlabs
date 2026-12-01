@@ -65,11 +65,11 @@
 
     <section id="local-demo" aria-labelledby="local-title">
       <div class="section-head"><p class="eyebrow">LOCAL SHOWCASE</p><h2 id="local-title">Run the pages on your own computer.</h2></div>
-      <p>Download or check out the <a href="https://github.com/djshellshoxxx/circula">Circula repository</a>. With Node.js 18 or newer, run this from the repository root on Windows, macOS or Linux:</p>
-      <pre><code>node demo/server.mjs</code></pre>
-      <p>Open <a href="http://127.0.0.1:4173/">http://127.0.0.1:4173/</a>. Stop the terminal server with <kbd>Ctrl</kbd> + <kbd>C</kbd>. The server serves only the showcase’s allowed files and listens only on your own computer.</p>
-      <p>The HTML pages can also be opened directly without a server. A local server is more reliable when browsers restrict storage on file URLs. There are no external fonts, analytics or CDN assets required to use the pages.</p>
-      <div class="grid"><article class="card"><h3>Reset sample data</h3><p>Use <strong>Reset demo</strong> in the sandbox. It restores the three fictional members and removes saved sample activity for that browser origin.</p></article><article class="card"><h3>Where changes live</h3><p>Sandbox data is saved in that browser’s local storage. Another browser or device has its own copy. Clearing site data removes it.</p></article><article class="card"><h3>Check the model</h3><pre><code>node --test demo/model.test.js</code></pre><p>The checks exercise consent, holds, fresh credit checks, decline, withdrawal and balanced entries.</p></article></div>
+      <p>Download or check out the <a href="https://github.com/djshellshoxxx/circuitdriftlabs">Circuit Drift Labs website repository</a>. The published showcase files are in its <code>circula</code> folder. Open <code>circula/index.html</code> for the overview or <code>circula/sandbox.html</code> for the practice interface; no installation is needed to open those files.</p>
+      <p>If your browser restricts storage on file URLs, use a local server instead. With Python 3 installed, run this from the Circuit Drift Labs repository root on Windows, macOS or Linux:</p>
+      <pre><code>python -m http.server 4173 --bind 127.0.0.1 --directory circula</code></pre>
+      <p>Open <a href="http://127.0.0.1:4173/">http://127.0.0.1:4173/</a>. Stop that terminal server with <kbd>Ctrl</kbd> + <kbd>C</kbd>. It serves the downloaded static showcase folder and listens only on your own computer. There are no external fonts, analytics or CDN assets required to use the pages.</p>
+      <div class="grid"><article class="card"><h3>Reset sample data</h3><p>Use <strong>Reset demo</strong> in the sandbox. It restores the three fictional members and removes saved sample activity for that browser origin.</p></article><article class="card"><h3>Where changes live</h3><p>Sandbox data is saved in that browser’s local storage. Another browser or device has its own copy. Clearing site data removes it.</p></article><article class="card"><h3>Check the notebook</h3><p>After an accepted trade, find its two rows in Ledger. For 25 credits, −25 plus +25 equals zero. Decline or withdraw a practice proposal and no ledger rows should appear.</p></article></div>
     </section>
 
     <section id="real-service" aria-labelledby="real-title">
