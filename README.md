@@ -54,6 +54,7 @@ Repositories currently indexed:
 ## Development wings
 
 - [Crypto Libertarian](https://djshellshoxxx.github.io/circuitdriftlabs/development/crypto-libertarian/) — experimental privacy and civic software, featuring [QuietVote](https://github.com/djshellshoxxx/quietvote). QuietVote remains a draft, unaudited, and not ready for real votes; a hosted demo is not live.
+- [ClassRupted](https://djshellshoxxx.github.io/CLASSifiedisRUPTed/) — local-first classifieds and cyclic barter development alpha. [Source repository](https://github.com/djshellshoxxx/CLASSifiedisRUPTed).
 
 ## Site design
 
