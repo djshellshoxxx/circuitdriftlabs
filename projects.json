@@ -1,0 +1,655 @@
+{
+  "schema_version": 1,
+  "home_url": "https://djshellshoxxx.github.io/circuitdriftlabs/",
+  "updated_on": "2026-12-02",
+  "projects": [
+    {
+      "repository": "3xoso",
+      "name": "3xOSO",
+      "description": "Visual three-oscillator synth with presets, sequencer, effects and an ear trainer.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/3xoso",
+      "page_url": "https://djshellshoxxx.github.io/3xoso/"
+    },
+    {
+      "repository": "ai-image-analyzer",
+      "name": "AI Image Analyzer",
+      "description": "Browser media-forensics workbench for content credentials, metadata and optional image classifiers.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/ai-image-analyzer",
+      "page_url": "https://djshellshoxxx.github.io/ai-image-analyzer/"
+    },
+    {
+      "repository": "Alignment-Benchmark-Suite",
+      "name": "Alignment Benchmark Suite",
+      "description": "Structured scenarios and tooling for evaluating AI model behavior.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/Alignment-Benchmark-Suite",
+      "page_url": null
+    },
+    {
+      "repository": "androidialup",
+      "name": "AndroidDialup",
+      "description": "Experimental Android control-UI design for a user-controlled SIP and dial-up server.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/androidialup",
+      "page_url": null
+    },
+    {
+      "repository": "AUDIO-COMMAND-LINE-TOOLS",
+      "name": "Audio Command Line Tools",
+      "description": "Batch-focused audio processing utilities for shell workflows.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/AUDIO-COMMAND-LINE-TOOLS",
+      "page_url": "https://djshellshoxxx.github.io/AUDIO-COMMAND-LINE-TOOLS/"
+    },
+    {
+      "repository": "audio-enviro-fingerprint",
+      "name": "Audio Environment Fingerprinter",
+      "description": "Desktop beta for reproducible acoustic-environment screening and evidence exports.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/audio-enviro-fingerprint",
+      "page_url": null
+    },
+    {
+      "repository": "audio-interface-diag",
+      "name": "Audio Interface Diag",
+      "description": "Live, DAW and technician workflows for audio-interface diagnostics.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/audio-interface-diag",
+      "page_url": null
+    },
+    {
+      "repository": "Auditory-Illusion-Laboratory",
+      "name": "Auditory Illusion Laboratory",
+      "description": "Psychoacoustic experiments and the Infinite Motion experimental instrument.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/Auditory-Illusion-Laboratory",
+      "page_url": "https://djshellshoxxx.github.io/Auditory-Illusion-Laboratory/"
+    },
+    {
+      "repository": "babbleforge",
+      "name": "BabbleForge",
+      "description": "Speech-shaped masking noise, multi-talker babble and hybrid sound textures.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/babbleforge",
+      "page_url": "https://djshellshoxxx.github.io/babbleforge/"
+    },
+    {
+      "repository": "backreverse",
+      "name": "BackReverse",
+      "description": "Reverse audio within controllable chunks while keeping their chronological order.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/backreverse",
+      "page_url": null
+    },
+    {
+      "repository": "batchscripts",
+      "name": "Batch Scripts",
+      "description": "Windows batch-script collection; project scripts are still to be added.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/batchscripts",
+      "page_url": null
+    },
+    {
+      "repository": "binauralwebeats",
+      "name": "Binaural Web Beats",
+      "description": "Browser-based binaural beat and tone experiments.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/binauralwebeats",
+      "page_url": "https://djshellshoxxx.github.io/binauralwebeats/"
+    },
+    {
+      "repository": "blowmywhistle",
+      "name": "BlowMyWhistle",
+      "description": "Project repository and shared development tooling; no application source yet.",
+      "category": "Other projects",
+      "source_url": "https://github.com/djshellshoxxx/blowmywhistle",
+      "page_url": null
+    },
+    {
+      "repository": "browsertonegen",
+      "name": "BrowserToneGen",
+      "description": "Multi-tone, sweep, noise and stereo signal generator.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/browsertonegen",
+      "page_url": "https://djshellshoxxx.github.io/browsertonegen/"
+    },
+    {
+      "repository": "leaks",
+      "name": "Candor / Leaks",
+      "description": "Anonymous-reporting research, specifications and early Community Edition implementation.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/leaks",
+      "page_url": null
+    },
+    {
+      "repository": "chopfractal",
+      "name": "ChopFractal",
+      "description": "Deterministic loop chopping and hierarchical rhythmic pattern generation.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/chopfractal",
+      "page_url": null
+    },
+    {
+      "repository": "CipherRep",
+      "name": "CipherRep",
+      "description": "Privacy-preserving reputation protocol specification; no working cryptographic implementation yet.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/CipherRep",
+      "page_url": null
+    },
+    {
+      "repository": "circuitdriftFX",
+      "name": "CircuitDrift FX",
+      "description": "Analog-inspired audio-effect core in development; GUI and wrappers are not implemented.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/circuitdriftFX",
+      "page_url": null
+    },
+    {
+      "repository": "circula",
+      "name": "Circula",
+      "description": "Self-hosted credit ledger for trading networks, with auditable double-entry postings.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/circula",
+      "page_url": null
+    },
+    {
+      "repository": "CLASSifiedisRUPTed",
+      "name": "ClassRupted",
+      "description": "Local-first classifieds and cyclic-barter development alpha.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/CLASSifiedisRUPTed",
+      "page_url": "https://djshellshoxxx.github.io/CLASSifiedisRUPTed/"
+    },
+    {
+      "repository": "crowdmike",
+      "name": "CrowdMike",
+      "description": "Audience-microphone reinforcement, processing, recording and playback system.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/crowdmike",
+      "page_url": null
+    },
+    {
+      "repository": "CrowdRead",
+      "name": "CrowdRead",
+      "description": "Experimental local audio analysis and DJ set-planning research.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/CrowdRead",
+      "page_url": null
+    },
+    {
+      "repository": "eMrorriM",
+      "name": "Cypherpunk Toolkit / eMrorriM",
+      "description": "Local browser tools for keys, secret sharing, encrypted messages and mirroring.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/eMrorriM",
+      "page_url": null
+    },
+    {
+      "repository": "d-w-b",
+      "name": "dæwæb / DAW Web",
+      "description": "Browser DAW workspace and interface prototypes under active development.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/d-w-b",
+      "page_url": "https://djshellshoxxx.github.io/d-w-b/"
+    },
+    {
+      "repository": "deckchek",
+      "name": "DeckChek",
+      "description": "DJ hardware and signal-path diagnostic workstation in development.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/deckchek",
+      "page_url": null
+    },
+    {
+      "repository": "freshift",
+      "name": "FreshSift",
+      "description": "Local Go crawler and browser interface for finding content and file URLs.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/freshift",
+      "page_url": "https://djshellshoxxx.github.io/freshift/"
+    },
+    {
+      "repository": "gapfill",
+      "name": "GapFill",
+      "description": "Experimental creative effect that fills spaces between musical events.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/gapfill",
+      "page_url": null
+    },
+    {
+      "repository": "GhostPay",
+      "name": "GhostPay",
+      "description": "Experimental client-side invoice and stealth-payment software; testnet beta work.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/GhostPay",
+      "page_url": null
+    },
+    {
+      "repository": "graylog-message-trace",
+      "name": "Graylog Message Trace",
+      "description": "Development trace viewer and CLI for inspecting stored-message evidence.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/graylog-message-trace",
+      "page_url": null
+    },
+    {
+      "repository": "GrooveMorph",
+      "name": "GrooveMorph",
+      "description": "Beta rhythmic effect with editable phrase variations and musical transitions.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/GrooveMorph",
+      "page_url": null
+    },
+    {
+      "repository": "groovescripting",
+      "name": "GrooveScripting",
+      "description": "Command-line groove, drum, bass and lead generation tools.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/groovescripting",
+      "page_url": null
+    },
+    {
+      "repository": "group-whisper-link",
+      "name": "Group Whisper Link",
+      "description": "Temporary encrypted browser group chat for up to six people.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/group-whisper-link",
+      "page_url": "https://djshellshoxxx.github.io/group-whisper-link/"
+    },
+    {
+      "repository": "humtrace",
+      "name": "HumTrace",
+      "description": "Prototype tools for measuring hum, spectral peaks and audio interference.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/humtrace",
+      "page_url": null
+    },
+    {
+      "repository": "interfearance-vst",
+      "name": "Interference",
+      "description": "Audio effect and playable source modeled on faulty analog signal paths.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/interfearance-vst",
+      "page_url": null
+    },
+    {
+      "repository": "librenms-utility-suite",
+      "name": "LibreNMS Utility Suite",
+      "description": "Early modular plugin for notes, bookmarks, diagnostics and device-management utilities.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/librenms-utility-suite",
+      "page_url": null
+    },
+    {
+      "repository": "loudnessbatch",
+      "name": "LoudnessBatch",
+      "description": "Batch loudness, peak, dynamics and stereo analysis.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/loudnessbatch",
+      "page_url": "https://djshellshoxxx.github.io/loudnessbatch/"
+    },
+    {
+      "repository": "luthier",
+      "name": "Luthier",
+      "description": "Physically modelled guitar instrument with standalone and plugin editions.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/luthier",
+      "page_url": "https://djshellshoxxx.github.io/luthier/"
+    },
+    {
+      "repository": "Markov-Stochastic-Pattern-Generator",
+      "name": "Markov",
+      "description": "Turn transition probabilities into evolving melodies with a built-in synth and MIDI output.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/Markov-Stochastic-Pattern-Generator",
+      "page_url": "https://djshellshoxxx.github.io/Markov-Stochastic-Pattern-Generator/"
+    },
+    {
+      "repository": "Miditest",
+      "name": "MIDItest",
+      "description": "MIDI controller diagnostics and message monitoring.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/Miditest",
+      "page_url": "https://djshellshoxxx.github.io/Miditest/"
+    },
+    {
+      "repository": "momentum",
+      "name": "Momentum",
+      "description": "Dynamic-derivative compressor project.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/momentum",
+      "page_url": null
+    },
+    {
+      "repository": "Wavetable-Morphing-Harmonic-Editor",
+      "name": "Morph Lab",
+      "description": "Sculpt 64 harmonics, morph keyframes, draw waveforms and export playable wavetables.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/Wavetable-Morphing-Harmonic-Editor",
+      "page_url": "https://djshellshoxxx.github.io/Wavetable-Morphing-Harmonic-Editor/"
+    },
+    {
+      "repository": "evolve",
+      "name": "MUTAGEN / EVOLVE",
+      "description": "Experimental sound-colony instrument; outside the current commercial product line.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/evolve",
+      "page_url": null
+    },
+    {
+      "repository": "overgrind",
+      "name": "Overgrind",
+      "description": "Windows GUI-fuzzing research and CLI; the planned standalone GUI is not yet available.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/overgrind",
+      "page_url": null
+    },
+    {
+      "repository": "p2p-offramp",
+      "name": "P2P Offramp",
+      "description": "Noncustodial local-trade and encrypted matching project in development.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/p2p-offramp",
+      "page_url": null
+    },
+    {
+      "repository": "pacemaker",
+      "name": "Pacemaker",
+      "description": "Live-band tempo-tracking engine and evaluation tools; plugin formats remain planned.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/pacemaker",
+      "page_url": null
+    },
+    {
+      "repository": "PartyPosterGen",
+      "name": "PartyPosterGen",
+      "description": "Artwork utility for DJ, rave and event promotion.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/PartyPosterGen",
+      "page_url": "https://djshellshoxxx.github.io/PartyPosterGen/"
+    },
+    {
+      "repository": "patchtrace",
+      "name": "PatchTrace",
+      "description": "Windows desktop workspace for comparing binaries and investigating patch changes.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/patchtrace",
+      "page_url": "https://djshellshoxxx.github.io/patchtrace/"
+    },
+    {
+      "repository": "pluginchek",
+      "name": "PluginChek",
+      "description": "Inspect DAW project files and recover plugin references.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/pluginchek",
+      "page_url": "https://djshellshoxxx.github.io/pluginchek/"
+    },
+    {
+      "repository": "PraWe-miTnegA",
+      "name": "PraWe-miTnegA",
+      "description": "Temporal security-fuzzing and forensic-analysis project for AI-agent workflows.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/PraWe-miTnegA",
+      "page_url": null
+    },
+    {
+      "repository": "prechorus",
+      "name": "PreChorus",
+      "description": "Voice-swarm and convergence effect for vocals, instruments and one-shots.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/prechorus",
+      "page_url": null
+    },
+    {
+      "repository": "quietvote",
+      "name": "QuietVote",
+      "description": "Experimental fictional-data decision demo; not suitable for real votes.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/quietvote",
+      "page_url": "https://djshellshoxxx.github.io/quietvote/"
+    },
+    {
+      "repository": "DAW_converter",
+      "name": "Rackcheck",
+      "description": "Inspect DAW projects for plugin, track and media dependencies; alpha software.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/DAW_converter",
+      "page_url": null
+    },
+    {
+      "repository": "replikrazy",
+      "name": "Replikrazy",
+      "description": "Local static-site inventory, dry-run mirroring plans and manual-export packages.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/replikrazy",
+      "page_url": null
+    },
+    {
+      "repository": "reverseback",
+      "name": "ReverseBack",
+      "description": "Reverse-audio processing application.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/reverseback",
+      "page_url": null
+    },
+    {
+      "repository": "ReverseVerb",
+      "name": "ReverseVerb",
+      "description": "Reverse-reverb effect with pre-hit sound design controls.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/ReverseVerb",
+      "page_url": null
+    },
+    {
+      "repository": "robodrummer",
+      "name": "RoboDrummer",
+      "description": "Adaptive virtual drummer for live guitar and jam sessions.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/robodrummer",
+      "page_url": null
+    },
+    {
+      "repository": "secure-temp-pidgen-chat",
+      "name": "Secure Temporary Chat",
+      "description": "Browser chat over supported networks with explicit encryption and routing controls.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/secure-temp-pidgen-chat",
+      "page_url": "https://djshellshoxxx.github.io/secure-temp-pidgen-chat/"
+    },
+    {
+      "repository": "shelloop",
+      "name": "Shelloop",
+      "description": "CLI live step sequencer and playable synth.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/shelloop",
+      "page_url": null
+    },
+    {
+      "repository": "shunt",
+      "name": "Shunt",
+      "description": "Developing DJ-network clock bridge, track logger and headless web interface.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/shunt",
+      "page_url": null
+    },
+    {
+      "repository": "SideForge",
+      "name": "SideForge",
+      "description": "Audio-production utility project.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/SideForge",
+      "page_url": null
+    },
+    {
+      "repository": "skipfiend",
+      "name": "SKIPFIEND",
+      "description": "Stutter, repeat and skip effects inspired by failing playback media.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/skipfiend",
+      "page_url": null
+    },
+    {
+      "repository": "snaircreator",
+      "name": "SnairCreator",
+      "description": "Turn source audio into snare or clap sounds.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/snaircreator",
+      "page_url": null
+    },
+    {
+      "repository": "snaral",
+      "name": "Snaral",
+      "description": "Prototype MIDI drum-and-bass synthesizer with an evolving feature specification.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/snaral",
+      "page_url": null
+    },
+    {
+      "repository": "SoniClue",
+      "name": "SonicClue",
+      "description": "Guided sound-and-vibration investigation with an evidence ledger.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/SoniClue",
+      "page_url": null
+    },
+    {
+      "repository": "soundgrind",
+      "name": "SoundGrind",
+      "description": "Design and research for an audio-application stress and fuzz-testing harness.",
+      "category": "Developer tools",
+      "source_url": "https://github.com/djshellshoxxx/soundgrind",
+      "page_url": null
+    },
+    {
+      "repository": "stage-signal",
+      "name": "StageSignal",
+      "description": "Live-performance visuals, video mixing, recording and lighting-control project.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/stage-signal",
+      "page_url": null
+    },
+    {
+      "repository": "surveycoin",
+      "name": "SurveyCoin",
+      "description": "Early project repository and documentation.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/surveycoin",
+      "page_url": null
+    },
+    {
+      "repository": "tabplayer",
+      "name": "TabPlayer",
+      "description": "Early tablature-to-MIDI performance engine and visual tab player.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/tabplayer",
+      "page_url": null
+    },
+    {
+      "repository": "texture-vst",
+      "name": "TEXTURE",
+      "description": "Granular pad instrument that turns a sample into evolving playable textures.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/texture-vst",
+      "page_url": null
+    },
+    {
+      "repository": "trackstats",
+      "name": "TrackStats",
+      "description": "Local music-library analytics and metadata health.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/trackstats",
+      "page_url": "https://djshellshoxxx.github.io/trackstats/"
+    },
+    {
+      "repository": "TransitGen",
+      "name": "TransitGen",
+      "description": "Seeded glitch-fill and transition-generator project; implementation under review.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/TransitGen",
+      "page_url": null
+    },
+    {
+      "repository": "TranspositionCalc",
+      "name": "Transposition Calculator",
+      "description": "Key, pitch, BPM, playback-rate and loop calculations.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/TranspositionCalc",
+      "page_url": "https://djshellshoxxx.github.io/TranspositionCalc/"
+    },
+    {
+      "repository": "Unaltered",
+      "name": "Unaltered",
+      "description": "Experimental client-side file fingerprints and timestamp proofs; unaudited.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/Unaltered",
+      "page_url": null
+    },
+    {
+      "repository": "visualsynth",
+      "name": "VisualSynth",
+      "description": "Browser visual-modular synthesis project with ongoing implementation work.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/visualsynth",
+      "page_url": "https://djshellshoxxx.github.io/visualsynth/"
+    },
+    {
+      "repository": "faultline",
+      "name": "Vivisect / Faultline",
+      "description": "Live-buffer sample chopping, granulation and rhythmic corruption effect.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/faultline",
+      "page_url": null
+    },
+    {
+      "repository": "webmicrophone",
+      "name": "WebMicrophone",
+      "description": "Microphone recording, parametric EQ, audio cleanup, live analysis and local re-rendering.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/webmicrophone",
+      "page_url": "https://djshellshoxxx.github.io/webmicrophone/"
+    },
+    {
+      "repository": "webphreak",
+      "name": "WebPhreak",
+      "description": "Historical tone archive with browser playback, research notes and WAV export.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/webphreak",
+      "page_url": "https://djshellshoxxx.github.io/webphreak/"
+    },
+    {
+      "repository": "websoundedit",
+      "name": "WebSoundEdit",
+      "description": "Visual multitrack editing, selection effects, tempo and loop tools, audio conversion and a shared scripting engine.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/websoundedit",
+      "page_url": "https://djshellshoxxx.github.io/websoundedit/"
+    },
+    {
+      "repository": "websynth",
+      "name": "WebSynth / Terrain Loom",
+      "description": "Browser instrument and experimental synthesis playground.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/websynth",
+      "page_url": "https://djshellshoxxx.github.io/websynth/"
+    },
+    {
+      "repository": "whisper-link",
+      "name": "Whisper Link",
+      "description": "Temporary two-person encrypted browser chat using exchanged connection codes.",
+      "category": "Privacy and community",
+      "source_url": "https://github.com/djshellshoxxx/whisper-link",
+      "page_url": "https://djshellshoxxx.github.io/whisper-link/"
+    },
+    {
+      "repository": "Filter-Coefficient-Z-Plane-Visualizer",
+      "name": "Z-Lab",
+      "description": "Design digital filters, edit poles and zeros, audition responses and export DSP code.",
+      "category": "Audio",
+      "source_url": "https://github.com/djshellshoxxx/Filter-Coefficient-Z-Plane-Visualizer",
+      "page_url": "https://djshellshoxxx.github.io/Filter-Coefficient-Z-Plane-Visualizer/"
+    }
+  ]
+}

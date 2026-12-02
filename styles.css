@@ -41,3 +41,22 @@
 @media (max-width: 620px) {
   .project-index-grid { grid-template-columns: 1fr; }
 }
+
+/* Public portfolio index: complete static list without JavaScript. */
+#projects [hidden] { display: none !important; }
+.project-filters { display: flex; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+.project-filters label { display: flex; flex-direction: column; gap: 8px; color: var(--text); font-size: 14px; }
+.project-filters label:first-child { flex: 1 1 260px; }
+.project-filters input, .project-filters select, .project-filters button { box-sizing: border-box; min-height: 44px; border: 1px solid var(--edge); border-radius: 4px; background: var(--surface); color: var(--text); padding: 10px 12px; font: 400 15px/1.4 var(--sans); }
+.project-filters input { width: 100%; }
+.project-filters input::placeholder { color: var(--muted); }
+.project-filters button { cursor: pointer; border-color: var(--teal); }
+.project-filters :is(input, select, button):focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.project-count, .project-category, .project-repository { font-family: var(--mono); }
+.project-count { font-size: 13px; color: var(--muted); }
+.project-category { color: var(--teal); font-size: 11px; letter-spacing: .04em; margin-bottom: 12px; }
+.project-index-card h3, .project-index-card p { overflow-wrap: anywhere; }
+.project-index-card .project-repository { color: var(--muted); font-size: 12px; margin-top: auto; }
+.project-index-card .project-links { margin-top: 0; }
+.project-links a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (max-width: 620px) { .project-filters { align-items: stretch; } .project-filters label, .project-filters button { width: 100%; } }

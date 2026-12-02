@@ -1,6 +1,10 @@
 # Circuit Drift Labs
 
-Circuit Drift Labs is a static GitHub Pages site for open-source audio tools, instruments, effects and browser utilities for producers and DJs, with selected experimental development wings.
+[![Circuit Drift Labs](assets/mark.svg)](https://djshellshoxxx.github.io/circuitdriftlabs/)
+
+[CDL home](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Brand guide](BRAND.md)
+
+Circuit Drift Labs is a static GitHub Pages hub for the owner's public audio, privacy, community and developer-tool projects.
 
 Live site: https://djshellshoxxx.github.io/circuitdriftlabs/
 
@@ -20,36 +24,18 @@ A separate **Experiments** area links:
 - Binaural Web Beats
 - BabbleForge
 
-## Complete audio project index
+## Complete public project index
 
-The homepage now includes a single project index linking every verified audio-related repository in the Circuit Drift Labs ecosystem, plus live GitHub Pages builds where they are known to exist.
+The homepage indexes all **81 public project repositories**, alongside the CDL homepage itself. Every entry has its exact repository link and a concise description; documented project pages have separate links. Search and category filters enhance the complete static list, which remains usable without JavaScript.
 
-Repositories currently indexed:
+The source of truth is [projects.json](projects.json). After editing it, regenerate the committed HTML:
 
-- trackstats
-- TranspositionCalc
-- Miditest
-- loudnessbatch
-- webmicrophone
-- browsertonegen
-- binauralwebeats
-- babbleforge
-- pluginchek
-- websynth
-- 3xoso
-- visualsynth
-- luthier
-- shelloop
-- snaircreator
-- robodrummer
-- ReverseVerb
-- interfearance-vst
-- reverseback
-- groovescripting
-- AUDIO-COMMAND-LINE-TOOLS
-- SideForge
-- GapFill
-- PartyPosterGen
+```sh
+node tools/render-project-index.mjs
+node tools/render-project-index.mjs --check
+```
+
+The generator uses only Node built-ins and does not query GitHub or require package installation. Check the repository's current status before treating any project as a stable release. Keep private project metadata out of this public catalog.
 
 ## Development wings
 
@@ -82,6 +68,10 @@ Edit `products.js` to add published plugin/instrument releases. Browser utilitie
 - `tools.css` — tools dropdown and utility-card styling
 - `site.js` — release cards plus accessible Tools dropdown behavior
 - `products.js` — optional instrument/effect release cards
+- `projects.json` — complete public repository catalog
+- `project-index.js` — optional local search and category filtering
+- `tools/render-project-index.mjs` — deterministic static catalog renderer
+- `BRAND.md` — shared logo, theme and reciprocal navigation requirements
 - `assets/*.svg` — original technical vector drawings and Circuit Drift Labs mark
 - `development/crypto-libertarian/index.html` — experimental privacy/civic software development wing
 - `docs/superpowers/specs/` — ecosystem design specifications
